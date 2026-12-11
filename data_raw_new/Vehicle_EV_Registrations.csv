@@ -1,0 +1,2256 @@
+level,state_ut,city,year,vehicle_type,registrations
+State,Andaman & Nicobar Islands,,2017,two_wheeler,9602
+State,Andaman & Nicobar Islands,,2018,two_wheeler,9588
+State,Arunachal Pradesh,,2026,electric_two_wheeler,1284
+State,A&N Islands,,2019,two_wheeler,9870
+State,Andaman & Nicobar Islands,,2020,two_wheeler,7146
+State,Andaman & Nicobar Islands,,2021,two_wheeler,7244
+State, Andaman & Nicobar Islands,,2022,two_wheeler,9443
+State,Andaman & Nicobar Islands,,2023,two_wheeler,9352
+State,Andaman & Nicobar Islands,,2024,two_wheeler,10236
+State,Andaman & Nicobar Islands,,2025,Two_Wheeler,9851
+State,Andaman & Nicobar Islands,,2026,two_wheeler,11993
+State,Andaman & Nicobar Islands,,2017,four_wheeler,830
+state,Andaman & Nicobar Islands,,2018,four_wheeler,920
+STATE,Andaman & Nicobar Islands,,2019,four_wheeler,896
+State,Andaman & Nicobar Islands,,2020,four_wheeler,1845
+State,Andaman & Nicobar Islands,,2021,four_wheeler,836
+State,Andaman & Nicobar Islands,,2022,four_wheeler,1137
+State,Jharkhand,,2019,four_wheeler,
+State,Andaman & Nicobar Islands,,2019,commercial_goods, 403 
+State,Andaman & Nicobar Islands,,2023,four_wheeler,1125
+State,Andaman & Nicobar Islands,,2024,Four Wheeler,1219
+State,Andaman & Nicobar Islands,,2025,four_wheeler,996
+State,Andaman & Nicobar Islands,,2026,four_wheeler,1253
+State,Andaman & Nicobar Islands,,2017,commercial_goods,362
+State,Andaman & Nicobar Islands,,2018,commercial_goods,387
+State,Andaman & Nicobar Islands,,2019,commercial_goods, 403 
+State,Andaman & Nicobar Islands,,2020,commercial_goods,228
+State,Andaman & Nicobar Islands,,2021,commercial_goods,301
+State, Andaman & Nicobar Islands,,2022,commercial_goods,371
+State,Andaman & Nicobar Islands,,2023,commercial_goods,374
+State,Andaman & Nicobar Islands,,2024,commercial_goods,407
+State,Andaman & Nicobar Islands,,2025,commercial_goods,485
+State,Andaman & Nicobar Islands,,2026,commercial_goods,408
+State, Andaman & Nicobar Islands,,2017,electric_two_wheeler,2
+State,Andaman & Nicobar Islands,,2018,electric_two_wheeler,3
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,electric_four_wheeler,39
+State,Andaman & Nicobar Islands,,2019,electric_two_wheeler,8
+State,Andaman & Nicobar Islands,,2020,electric two wheeler,11
+State,Andaman & Nicobar Islands,,2021,electric_two_wheeler,18
+State ,Andaman & Nicobar Islands,,2022,electric_two_wheeler,59
+State,Andaman & Nicobar Islands,,2023,electric_two_wheeler,94
+State,Andaman & Nicobar Islands,,2024,electric_two_wheeler,147
+State ,Andaman & Nicobar Islands,,2025,electric_two_wheeler,141
+State,Andaman & Nicobar Islands,,2026,electric_two_wheeler,237
+State,Telangana,,2023,commercial_goods,34005
+State,Andaman & Nicobar Islands,,2017,electric_four_wheeler,0
+State,Andaman & Nicobar Islands,,2018,electric_four_wheeler,0
+State,Andaman & Nicobar Islands,,2019,electric_four_wheeler,0
+State,Andaman & Nicobar Islands,,2020,electric_four_wheeler,0
+State,Andaman & Nicobar Islands,,2021,electric_four_wheeler,1
+State,Andaman & Nicobar Islands,,2022,electric_four_wheeler,2
+State,Andaman & Nicobar Islands,,2023,electric_four_wheeler,5
+state,Andaman & Nicobar Islands,,2024,electric_four_wheeler,11
+State,Andaman & Nicobar Islands,,2025,electric_four_wheeler,17
+State,Andaman & Nicobar Islands,,2026,electric_four_wheeler,23
+State,Andhra Pradesh,,2017,two_wheeler,834524
+State,Andhra Pradesh,,2018,two_wheeler,901027
+State,Andhra Pradesh,,2019,two_wheeler ,883904
+State,Andhra Pradesh,,2020,two_wheeler,769124
+State,Andhra Pradesh,,2021,two_wheeler,793929
+State,Andhra Pradesh,,2022,two_wheeler,887871
+State,Andhra Pradesh,,2023,two_wheeler,1104273
+State,Andhra Pradesh,,2024,two_wheeler,960434
+State,Andhra Pradesh,,2025,two_wheeler,986427
+State,Andhra Pradesh,,2026,two_wheeler,1032599
+State,Andhra Pradesh,,2017,four_wheeler,186395
+State,Andhra Pradesh,,2018,four_wheeler,200032
+State,Andhra Pradesh,,2019,four_wheeler,182926
+State,Andhra Pradesh,,2020,four_wheeler,145217
+State,Chandigarh,,2023,electric_four_wheeler,157
+State,Andhra Pradesh,,2021,four_wheeler,168361
+State,Andhra Pradesh,,2022,four_wheeler,218509
+STATE,Andhra Pradesh,,2023,four_wheeler,257071
+State,Andhra pradesh,,2024,four_wheeler,256241
+State,Andhra Pradesh,,2025,four_wheeler,240375
+State,Andhra Pradesh,,2026,four_wheeler,237506
+State,Andhra Pradesh,,2017,commercial_goods,36007
+State,Andhra Pradesh,,2018,commercial_goods,38220
+State,Andhra Pradesh,,2019,Commercial_Goods,29032
+State,Andhra Pradesh,,2020,commercial_goods,19700
+State,Andhra Pradesh,,2021,commercial_goods,26598
+State,Andhra Pradesh,,2022,commercial_goods,35146
+State,Andhra Pradesh,,2023,commercial_goods,
+State,Andhra Pradesh,,2024,commercial_goods,38384
+State,Andhra Pradesh,,2025,commercial_goods,40179
+STATE,Andhra Pradesh,,2026,commercial_goods,40086
+State,Maharashtra,,2019,four_wheeler,305070
+State,Andhra Pradesh,,2017,electric_two_wheeler,572
+State,Andhra pradesh,,2018,electric_two_wheeler,-1174
+State,Andhra Pradesh,,2019,electric_two_wheeler,2437
+State,Andhra Pradesh,,2020,electric_two_wheeler,3554
+State,Andhra Pradesh,,2021,electric_two_wheeler,"5,597"
+State,Andhra  Pradesh,,2022,electric_two_wheeler,17404
+State,Andhra Pradesh,,2023,electric_two_wheeler,36271
+State,Andhra Pradesh,,2024,electric_two_wheeler,44067
+State,Andhra Pradesh,,2025,electric_two_wheeler,56355
+State,Andhra Pradesh,,2026,electric_two_wheeler,19310
+State,Andhra Pradesh,,2017,electric_four_wheeler,
+State,Andhra Pradesh,,2018,electric_four_wheeler,38
+State,Andhra Pradesh,,2019,electric_four_wheeler,88
+State,Andhra Pradesh,,2020,electric_four_wheeler,145
+State,Andhra Pradesh,,2021,electric_four_wheeler,316
+State,Andhra Pradesh,,2022,electric_four_wheeler,997
+State,Andhra Pradesh,,2023,electric_four_wheeler,1814
+State,Andhra Pradesh,,2024,electric_four_wheeler,3807
+State ,Andhra Pradesh,,2025,electric four wheeler,6245
+State,Andhra Pradesh,,2026,electric_four_wheeler,8671
+State,Arunachal Pradesh,,2017,two_wheeler,
+State,Arunachal Pradesh,,2018,two_wheeler,15309
+State,Arunachal Pradesh,,2019,two_wheeler,15734
+State,Arunachal Pradesh,,2020,two_wheeler,12891
+State,Arunachal Pradesh,,2021,two_wheeler, 14928 
+State,Arunachal Pradesh,,2022,Two_Wheeler,14956
+State,Arunachal Pradesh,,2023,two_wheeler,16734
+State,Maharashtra,,2023,four_wheeler,365033
+State,Arunachal Pradesh,,2024,two_wheeler,14935
+State,Arunachal Pradesh,,2025,two_wheeler,17926
+State,Arunachal  Pradesh,,2026,two_wheeler,18848
+State, Arunachal Pradesh,,2017,four_wheeler,4395
+State,Arunachal Pradesh,,2018,four_wheeler,5034
+State,Arunachal Pradesh,,2019,four_wheeler,4608
+State,Arunachal Pradesh,,2020,four_wheeler,3047
+State,Arunachal Pradesh,,2021,four_wheeler,4531
+State,Arunachal Pradesh,,2022,four_wheeler,5393
+State,Lakshadweep ,,2024,electric_four_wheeler,2
+State, Arunachal Pradesh,,2023,four_wheeler,6709
+State,Arunachal Pradesh,,2024,four_wheeler,6161
+State,Arunachal Pradesh,,2025,Four_Wheeler,6928
+State,Arunachal Pradesh,,2026,four_wheeler,7117
+State,Arunachal Pradesh,,2017,commercial_goods,1012
+STATE,Arunachal Pradesh,,2018,commercial_goods,1101
+State,Arunachal Pradesh,,2023,four_wheeler,6767
+State,Arunachal Pradesh,,2019,commercial_goods,970
+State,arunachal pradesh,,2020,commercial_goods,566
+State,Arunachal Pradesh,,2021,commercial_goods,
+State,Arunachal Pradesh,,2022,commercial_goods,
+State,Arunachal Pradesh,,2023,commercial_goods,1184
+State,Arunachal Pradesh,,2024,commercial_goods,1184
+State,Arunachal Pradesh,,2025,commercial_goods,1337
+State,Arunachal Pradesh,,2026,commercial goods,1320
+State,Arunachal Pradesh,,2017,electric_two_wheeler,9
+State,Arunachal Pradesh,,2018,electric_two_wheeler,20
+State,Arunachal Pradesh,,2019,electric_two_wheeler,42
+State,Arunachal Pradesh,,2020,electric_two_wheeler, 65 
+State,Arunachal Pradesh,,2021,electric_two_wheeler,156
+State,Arunachal Pradesh,,2022,electric_two_wheeler,301
+State,Arunachal Pradesh,,2023,electric_two_wheeler,649
+State,Arunachal Pradesh,,2024,electric_two_wheeler,888
+State,Arunachal Pradesh,,2025,electric_two_wheeler,1085
+State,Arunachal Pradesh,,2026,electric_two_wheeler,1284
+State,Arunachal Pradesh,,2017,electric_four_wheeler,1
+State,Arunachal Pradesh,,2018,electric_four_wheeler,1
+State,Arunachal Pradesh,,2019,electric four wheeler,2
+State,Arunachal Pradesh,,2020,electric_four_wheeler,3
+State,Arunachal Pradesh,,2021,electric_four_wheeler,7
+State,Arunachal Pradesh,,2022,electric_four_wheeler,26
+State,Arunachal Pradesh,,2023,electric_four_wheeler,77
+State,ARUNACHAL PRADESH,,2024,electric_four_wheeler,145
+State,Arunachal Pradesh,,2025,Electric_Four_Wheeler,192
+State ,Arunachal Pradesh,,2026,electric_four_wheeler,296
+State,Assam,,2017,two_wheeler,292436
+State,Assam,,2018,two_wheeler,337824
+State,Assam,,2019,two_wheeler,350157
+State,Assam,,2020,two_wheeler,
+State,Assam,,2021,two_wheeler,293301
+State,Assam,,2022,two_wheeler,927002
+State ,Assam,,2023,two_wheeler,337503
+State,Assam,,2024,two_wheeler,367321
+State,Assam,,2025,two_wheeler,438060
+State,Assam,,2026,two_wheeler,491345
+State,Assam,,2017,four_wheeler,49386
+State,Assam,,2018,four_wheeler,50297
+State,Assam,,2019,four_wheeler,"41,433"
+State ,Assam,,2020,four_wheeler,31346
+State,Tamil Nadu,,2021,four_wheeler,280272
+State,Assam,,2021,four_wheeler,47006
+State,Assam,,2022,four_wheeler,57324
+State,Assam,,2023,four_wheeler,61654
+State,Assam,,2024,four_wheeler,71578
+State,Assam,,2025,four_wheeler,73536
+State,Assam ,,2026,four_wheeler,81794
+State, Assam,,2017,commercial_goods,22083
+State,Chandigarh,,2025,four_wheeler,12129
+State,Assam,,2018,commercial_goods,"26,385"
+State,Assam,,2019,commercial_goods,22317
+State,Assam,,2020,commercial_goods,
+State,Assam,,2021,commercial_goods,20335
+State,Assam,,2022,commercial_goods,22300
+State,Assam,,2023,commercial_goods,32610
+State,Assam,,2024,commercial_goods,29214
+State,Assam,,2025,commercial_goods,30307
+State,Assam ,,2026,commercial_goods,-
+State,Assam,,2017,electric_two_wheeler,230
+State,Assam,,2018,electric_two_wheeler,401
+State,Assam,,2019,electric_two_wheeler,622
+State,Assam,,2020,electric_two_wheeler,
+State ,Assam,,2021,electric_two_wheeler,2199
+State,Assam,,2022,electric_two_wheeler,
+State,Assam,,2023,electric_two_wheeler,10288
+State,Assam,,2024,electric_two_wheeler,16803
+State,Assam,,2025,electric_two_wheeler,18814
+State,Assam,,2026,electric two wheeler,25707
+State,Assam,,2017,electric_four_wheeler,7
+State,Assam,,2018,EV four wheeler,17
+State,Assam,,2019,electric_four_wheeler,35
+STATE,Andaman & Nicobar Islands,,2019,four_wheeler,896
+State,Assam,,2020,electric_four_wheeler,42
+State,Assam,,2021,electric_four_wheeler,87
+State,Assam,,2022,electric_four_wheeler,288
+State,Assam,,2023,electric_four_wheeler,852
+State,Assam,,2024,electric_four_wheeler,1401
+State,Assam,,2025,electric_four_wheeler,2185
+State,Himachal Pradesh,,2022,four_wheeler,27839
+State,Assam,,2026,electric_four_wheeler,3640
+State,Odisha,,2026,four_wheeler,107466
+State,Bihar,,2017,two_wheeler,999306
+State,Bihar,,2018,two_wheeler,1087590
+State,Bihar,,2019,two_wheeler,944808
+State,BIHAR,,2020,two_wheeler,873664
+State,Bihar,,2021,two_wheeler,1080655
+State,Bihar,,2022,two_wheeler,1135180
+City,Karnataka,Bangalore,2025,electric_four_wheeler,16308
+State,Bihar,,2023,two_wheeler,1292349
+State,Bihar,,2024,two_wheeler, 1166096 
+State,Bihar,,2025,TWO_WHEELER,1311648
+State,Bihar,,2026,two_wheeler,1265081
+State,Bihar,,2017,four_wheeler,105314
+State,Bihar,,2018,four_wheeler ,120573
+State,Bihar,,2019,four_wheeler,109341
+State,Bihar,,2020,four_wheeler,73040
+State,Bihar,,2021,four_wheeler,93775
+City,Karnataka,Bengaluru,2021,two_wheeler,292735
+State,Bihar,,2022,four_wheeler,123367
+State,Bihar,,2023,four_wheeler,160963
+State,Bihar,,2024,four_wheeler,
+State,Bihar,,2025,four_wheeler,188072
+State,Bihar,,2026,four_wheeler,158948
+State,Bihar,,2017,Commercial_Goods, 63219 
+STATE,bihar,,2018,commercial_goods,67862
+State,Bihar ,,2019,commercial_goods,52207
+State,Bihar,,2020,commercial_goods,n/a
+State,Bihar,,2021,commercial_goods,
+State,Bihar,,2022,Commercial_Goods,65748
+State,Bihar,,2023,commercial_goods,64533
+State,Bihar,,2024,commercial_goods,77802
+State,Bihar,,2025,commercial_goods, 66963 
+State,Bihar ,,2026,commercial_goods,80954
+State,Bihar,,2017,electric_two_wheeler,543
+STATE,Madhya Pradesh,,2025,four_wheeler,178395
+State,Bihar,,2018,electric_two_wheeler,948
+State,Bihar,,2019,electric_two_wheeler,
+State,Bihar,,2020,electric_two_wheeler,3209
+State,Bihar,,2021,electric_two_wheeler,6540
+State,Bihar,,2022,electric_two_wheeler,17120
+State,Bihar,,2023,electric_two_wheeler,35005
+State ,Bihar,,2024,electric_two_wheeler,"46,778"
+State,Bihar,,2025,electric_two_wheeler,58339
+State,Bihar,,2026,electric_two_wheeler,70554
+State,Bihar,,2017,electric_four_wheeler,13
+State,Bihar,,2018,electric_four_wheeler,25
+State,Bihar,,2019,electric_four_wheeler,135
+State,Dadra & Nagar Haveli and Daman & Diu,,2018,two_wheeler,28442
+State,Bihar,,2020,electric_four_wheeler,68
+State,Bihar,,2021,electric_four_wheeler,
+State,Bihar,,2022,electric_four_wheeler,562
+State,Bihar,,2023,electric_four_wheeler,1758
+State,Bihar,,2024,electric_four_wheeler,2834
+State,Telangana,,2019,electric_four_wheeler,
+State,Bihar,,2025,electric_four_wheeler,5189
+State,Bihar,,2026,electric_four_wheeler,7677
+State,Chandigarh,,2017,two_wheeler,16723
+State,Chandigarh,,2018,two_wheeler,18520
+State,Chandigarh,,2019,two_wheeler,16965
+State,Chandigarh,,2020,two_wheeler,14990
+STATE,Chandigarh,,2021,two_wheeler,16219
+State,Chandigarh,,2022,two_wheeler,15876
+State,Chandigarh,,2023,two_wheeler,19067
+State,Chandigarh,,2024,two_wheeler,22273
+State,Chandigarh,,2025,two_wheeler,20347
+City,Delhi,New Delhi,2022,two_wheeler,247312
+State,Maharashtra,,2017,two_wheeler,1406588
+State,Chandigarh,,2026,two_wheeler,22072
+State,Chandigarh,,2017,four_wheeler,8422
+State,Chandigarh,,2018,four_wheeler,
+State,Chandigarh,,2019,four_wheeler,8411
+State,Chandigarh,,2020,four_wheeler,5521
+State,Chandigarh,,2021,four_wheeler,7405
+State,Chandigarh,,2022,four_wheeler,10448
+State,Chandigarh,,2023,four_wheeler,11392
+State,Chandigarh,,2024,four_wheeler,11242
+State,Chandigarh,,2025,four_wheeler,12129
+State,Chandigarh,,2026,four_wheeler,12129
+State,Chandigarh,,2017,commercial_goods,233
+State,Chandigarh,,2018,commercial_goods,1074
+State,CHANDIGARH,,2019,commercial_goods,896
+State,Chandigarh,,2020,commercial_goods,595
+State,Chandigarh,,2021,commercial_goods,774
+State,Chandigarh,,2022,commercial_goods,
+State,Chandigarh,,2023,commercial_goods,1053
+State,Chandigarh,,2024,commercial_goods,NA
+State,Chandigarh,,2025,commercial_goods, 1245 
+state, Chandigarh,,2026,commercial_goods,1152
+State,Chandigarh,,2017,electric_two_wheeler,25
+State,Telangana ,,2021,four_wheeler,123136
+State,Chandigarh,,2018,electric two wheeler,57
+State,Chandigarh,,2019,electric_two_wheeler,145
+State,Chandigarh,,2020,electric_two_wheeler,176
+State,Chandigarh,,2021,Electric_Two_Wheeler,423
+State,Chandigarh,,2022,electric_two_wheeler,974
+State,Chandigarh,,2023,electric_two_wheeler,2007
+State,A&N Islands,,2019,two_wheeler,9870
+State, Chandigarh,,2024,electric_two_wheeler,2075
+State,Chandigarh,,2025,electric_two_wheeler,3513
+State,Chandigarh ,,2026,electric_two_wheeler,3829
+State,Chandigarh,,2017,electric_four_wheeler,2
+State,Chandigarh,,2018,electric_four_wheeler,3
+City,Delhi,New Delhi,2023,two_wheeler,280385
+State,Chandigarh,,2019,electric_four_wheeler,6
+State,Chandigarh,,2020,electric_four_wheeler,9
+State,Chandigarh,,2021,electric_four_wheeler,18
+State,Chandigarh,,2022,electric_four_wheeler,
+State,Chandigarh,,2023,electric_four_wheeler,157
+State,Chandigarh,,2024,electric_four_wheeler,279
+State,Chandigarh,,2025,electric_four_wheeler,577
+State,Chandigarh,,2026,electric_four_wheeler,771
+State,Puducherry,,2024,four_wheeler,5975
+State,Chhattisgarh,,2017,two_wheeler,525796
+State,Chhattisgarh,,2018,two_wheeler,595851
+State,Chhattisgarh,,2019,two_wheeler,522675
+State, Chhattisgarh,,2020,two_wheeler,394693
+State,Chhattisgarh,,2021,two_wheeler,518037
+State,Chhattisgarh,,2022,two_wheeler,477487
+State,Chhattisgarh,,2023,two_wheeler,621187
+State,Chhattisgarh,,2024,two_wheeler,--
+State,Chhattisgarh,,2025,two_wheeler,617921
+State,Chhatisgarh,,2026,two_wheeler,667874
+State,Chhattisgarh,,2017,four_wheeler,65196
+State,Chhattisgarh,,2018,four_wheeler,60452
+State,Chhattisgarh,,2019,four_wheeler,63130
+State,Chhattisgarh,,2020,four_wheeler,43747
+State,Chhattisgarh,,2021,four_wheeler,49615
+State,Chhattisgarh,,2022,four_wheeler,68138
+State,Chhattisgarh,,2023,four_wheeler,85506
+State,Chhattisgarh,,2024,four_wheeler,88948
+State,Chhattisgarh,,2025,four_wheeler,84380
+State,Chhattisgarh,,2026,four_wheeler,
+State,Chhattisgarh,,2017,commercial_goods,15012
+State,Chhattisgarh ,,2018,commercial_goods,16685
+State,Chhattisgarh,,2019,Commercial_Goods,15009
+State,Chandigarh,,2023,electric_two_wheeler,2007
+State,Chhatisgarh,,2020,commercial_goods,9275
+State,Chhattisgarh,,2021,commercial_goods,N/A
+State,Chhattisgarh,,2022,commercial_goods,14587
+State,Chhattisgarh,,2023,commercial_goods,15650
+State,Chhattisgarh,,2024,commercial_goods,14747
+State,Chhattisgarh,,2025,commercial_goods,17743
+State,Chhattisgarh,,2026,commercial_goods,18281
+State,Chhattisgarh,,2017,electric_two_wheeler,
+State,Chhattisgarh,,2018,electric_two_wheeler,344
+State,Kerala,,2023,electric_two_wheeler,35547
+State,Chhattisgarh,,2019,electric_two_wheeler,888
+State,Chhattisgarh,,2020,electric_two_wheeler,1530
+State ,Chhattisgarh,,2021,electric_two_wheeler,2399
+State,Chhatisgarh,,2022,electric_two_wheeler,
+State ,Chhattisgarh,,2023,electric_two_wheeler,
+State,Chhattisgarh,,2024,electric_two_wheeler,20106
+State,Chhattisgarh,,2025,electric_two_wheeler,17822
+State,Chhattisgarh,,2026,electric_two_wheeler,
+State,Chhattisgarh,,2017,electric_four_wheeler,10
+State,Chhattisgarh,,2018,electric_four_wheeler,19
+State,Chhattisgarh,,2019,electric_four_wheeler,41
+State,Chhattisgarh,,2020,electric_four_wheeler,
+State,Chhattisgarh,,2021,electric_four_wheeler,146
+State,Chhattisgarh,,2022,electric_four_wheeler,437
+State,Chhattisgarh,,2023,electric_four_wheeler,975
+STATE,Chhattisgarh,,2024,electric_four_wheeler,2511
+State,Chhattisgarh,,2025,electric_four_wheeler,2762
+State,Chhattisgarh,,2026,electric_four_wheeler,3926
+State,Dadra & Nagar Haveli and Daman & Diu,,2017,two_wheeler,21728
+State,Dadra & Nagar Haveli and Daman & Diu,,2018,two_wheeler,28442
+State,Dadra & Nagar Haveli and Daman & Diu,,2019,two_wheeler,26598
+State,Dadra and Nagar Haveli and Daman and Diu,,2020,two_wheeler,23205
+State,Dadra & Nagar Haveli and Daman & Diu,,2021,two_wheeler,19846
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,two_wheeler,26786
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,two_wheeler,26466
+State,Dadra & Nagar Haveli and Daman & Diu,,2024,two_wheeler,29076
+State,Dadra & Nagar Haveli and Daman & Diu,,2025,two_wheeler,25344
+State,Dadra & Nagar Haveli and Daman & Diu,,2026,two_wheeler,32660
+State,Kerala,,2026,electric_four_wheeler,19218
+State,Dadra & Nagar Haveli and Daman & Diu,,2017,four_wheeler,3771
+State,Dadra & Nagar Haveli and Daman & Diu,,2018,four_wheeler,3803
+State,Dadra & Nagar Haveli and Daman & Diu,,2019,four_wheeler,3772
+State,Dadra & Nagar Haveli and Daman & Diu,,2020,four_wheeler,2555
+State,Kerala,,2024,electric_four_wheeler,
+State,Dadra & Nagar Haveli and Daman & Diu,,2021,four_wheeler,3188
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,four_wheeler, 4004 
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,four_wheeler,4170
+State,Dadra & Nagar Haveli and Daman & Diu,,2024,four_wheeler,5144
+State,Dadra & Nagar Haveli and Daman & Diu,,2025,four_wheeler,5381
+State,Dadra  &  Nagar  Haveli  and  Daman  &  Diu,,2026,four_wheeler,4898
+State,Dadra & Nagar Haveli and Daman & Diu,,2017,commercial_goods,1082
+State,Dadra & Nagar Haveli and Daman & Diu,,2018,commercial_goods,1149
+State ,Dadra & Nagar Haveli and Daman & Diu,,2019,commercial_goods,1092
+State,Chhattisgarh,,2024,commercial_goods,14747
+State,Dadra & Nagar Haveli and Daman & Diu,,2020,commercial_goods,640
+state,Dadra & Nagar Haveli and Daman & Diu,,2021,commercial_goods,821
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,commercial_goods,1176
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,commercial_goods,1224
+State,Dadra & Nagar Haveli and Daman & Diu,,2024,commercial_goods, 1460 
+State,Dadra & Nagar Haveli and Daman & Diu,,2025,commercial_goods,1314
+State,Dadra & Nagar Haveli and Daman & Diu,,2026,commercial_goods,1280
+State,Dadra and Nagar Haveli and Daman and Diu,,2017,electric_two_wheeler,10
+State,Assam,,2021,two_wheeler,293301
+State,Dadra & Nagar Haveli and Daman & Diu,,2018,electric_two_wheeler,19
+State,Dadra & Nagar Haveli and Daman & Diu,,2019,electric_two_wheeler,40
+State,Dadra & Nagar Haveli and Daman & Diu,,2020,electric_two_wheeler,63
+State,Dadra & Nagar Haveli and Daman & Diu,,2021,electric_two_wheeler,100
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,electric_two_wheeler,272
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,electric_two_wheeler,550
+State,Dadra & Nagar Haveli and Daman & Diu,,2024,electric_two_wheeler,611
+State,Dadra & Nagar Haveli and Daman & Diu,,2025,electric_two_wheeler,879
+State,Dadra & Nagar Haveli and Daman & Diu,,2026,electric_two_wheeler,1342
+State,Dadra & Nagar Haveli and Daman & Diu,,2017,electric_four_wheeler,0
+State,Dadra & Nagar Haveli and Daman & Diu,,2018,electric_four_wheeler,1
+State,Dadra & Nagar Haveli and Daman & Diu,,2019,electric_four_wheeler,1
+STATE,Dadra & Nagar Haveli and Daman & Diu,,2020,electric_four_wheeler,3
+State,Dadra & Nagar Haveli and Daman & Diu,,2021,electric_four_wheeler,5
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,electric_four_wheeler,15
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,electric_four_wheeler,39
+State,Dadra & Nagar Haveli and Daman & Diu,,2024,electric_four_wheeler,62
+State,Dadra & Nagar Haveli and Daman & Diu,,2025,electric_four_wheeler,138
+State,Dadra & Nagar Haveli and Daman & Diu,,2026,electric_four_wheeler,158
+State,Delhi,,2017,two_wheeler,302495
+State,Delhi,,2018,two_wheeler,282201
+State ,Delhi,,2019,two_wheeler,"3,06,648"
+State,Delhi,,2020,two_wheeler,216910
+State,Delhi,,2021,two_wheeler,
+State,Delhi,,2022,two_wheeler,
+State,Delhi,,2023,two_wheeler,311023
+State,Delhi,,2024,two_wheeler,326607
+State,Delhi,,2025,TWO_WHEELER,329476
+State,Delhi,,2026,two_wheeler,394496
+State,Delhi,,2017,four_wheeler,74789
+State ,Delhi,,2018,four_wheeler,82790
+State,Delhi,,2019,four_wheeler,79504
+State,Delhi,,2020,four_wheeler,59308
+State,Delhi,,2021,four_wheeler,67032
+State,Delhi,,2022,four_wheeler,94172
+STATE,Delhi,,2023,Four_Wheeler,108050
+State,Delhi,,2024,four_wheeler,--
+State,Delhi,,2025,four_wheeler,121452
+State,Delhi,,2026,four_wheeler,117676
+State,Delhi,,2017,commercial_goods,20028
+State,haryana,,2017,four_wheeler,107776
+State,Delhi,,2018,commercial_goods ,24676
+State,Delhi,,2019,commercial_goods,23536
+State,Delhi,,2020,commercial goods,14391
+State,Delhi,,2021,commercial_goods,18232
+State,Delhi,,2022,commercial_goods,20245
+State,Delhi,,2023,commercial_goods,24340
+State,Andaman & Nicobar Islands,,2025,Two_Wheeler,9851
+State,DELHI,,2024,commercial_goods,32639
+State,Delhi,,2025,commercial_goods,
+State,Delhi,,2026,commercial_goods,32458
+State,Delhi,,2017,electric_two_wheeler,677
+State,Delhi,,2018,electric_two_wheeler,1610
+State,Delhi,,2019,electric_two_wheeler,2696
+State,Delhi,,2020,electric_two_wheeler,5050
+State,Delhi,,2021,electric_two_wheeler,2780
+State,Delhi,,2022,electric_two_wheeler,23505
+State,Delhi,,2023,electric_two_wheeler,42106
+State,Delhi,,2024,electric_two_wheeler,59607
+State,Delhi,,2025,electric_two_wheeler,62248
+State,Delhi,,2026,Electric_Two_Wheeler,102545
+State,Arunachal Pradesh,,2020,Two Wheeler,12610
+State,Delhi,,2017,electric_four_wheeler,85
+State ,Delhi,,2018,electric_four_wheeler,157
+State,Delhi,,2019,electric_four_wheeler,262
+State,Delhi,,2020,electric_four_wheeler,385
+State,Delhi,,2021,electric_four_wheeler,722
+State,Nagaland,,2022,two_wheeler,27309
+State,Delhi,,2022,electric_four_wheeler,2403
+State,Delhi,,2023,electric_four_wheeler,8004
+State,DELHI,,2024,electric_four_wheeler,11039
+State,Ladakh,,2022,commercial_goods,185
+STATE,Delhi,,2025,electric_four_wheeler,17294
+State,Delhi,,2026,electric_four_wheeler,28701
+State,Goa,,2017,two_wheeler,32269
+State,Goa,,2018,two_wheeler,33372
+State,Goa,,2019,two_wheeler,34494
+State,Goa,,2020,two_wheeler,25460
+State,Goa,,2021,two_wheeler,28939
+state,Goa,,2022,two_wheeler,32149
+State,Maharashtra,,2017,commercial_goods,138101
+State,Goa,,2023,two_wheeler,38187
+STATE,Goa,,2024,two wheeler,38081
+State,Goa,,2025,two_wheeler,39510
+State,Goa ,,2026,two_wheeler,43459
+State,Goa,,2017,four_wheeler,9766
+State,Uttarakhand,,2023,commercial_goods ,12210
+State,Goa,,2018,four_wheeler,10244
+State,Goa,,2019,four_wheeler,9868
+State,Dadra & Nagar Haveli and Daman & Diu,,2023,two_wheeler,26466
+State,Goa,,2020,four_wheeler ,7343
+State,Goa,,2021,four_wheeler,8685
+State,Goa,,2022,four_wheeler,11182
+State,Goa,,2023,four_wheeler,11923
+State,Goa,,2024,four_wheeler,12319
+State,Goa,,2025,four_wheeler,14073
+State,Goa,,2026,four_wheeler,14387
+State,Goa,,2017,commercial_goods,2208
+State,Meghalaya,,2026,four_wheeler,8346
+City,Maharashtra,mumbai,2020,Commercial_Goods,9696
+State,Goa,,2018,commercial_goods,2409
+State,Goa,,2019,commercial_goods,2120
+State,Goa ,,2020,commercial_goods, 1376 
+State,Goa,,2021,commercial_goods,1847
+State,Goa,,2022,commercial_goods,2330
+state,Tamil Nadu,,2025,two_wheeler,2255448
+State,Goa,,2023,commercial_goods,2425
+State,Goa,,2024,commercial_goods,"2,805"
+State,Goa,,2025,commercial_goods,2667
+State,Goa,,2026,commercial_goods,
+State,Goa,,2017,electric_two_wheeler,35
+State,Goa,,2018,EV two wheeler,69
+State,Goa,,2019,electric_two_wheeler,123
+State,Goa,,2020,electric_two_wheeler,-
+STATE,Goa,,2021,electric_two_wheeler,551
+State,Goa,,2022,electric_two_wheeler,972
+State,Goa,,2023,electric_two_wheeler,2063
+State,Goa,,2024,electric_two_wheeler,2494
+State,Goa,,2025,electric_two_wheeler,3184
+State,Goa,,2026,electric_two_wheeler,5065
+State,Goa,,2017,electric_four_wheeler,3
+State,Goa,,2018,electric_four_wheeler,7
+State,Goa,,2019,electric_four_wheeler,12
+State,Goa,,2020,EV four wheeler,19
+State,Goa,,2021,electric_four_wheeler,34
+State,Goa,,2022,electric_four_wheeler,157
+State,Goa,,2023,electric_four_wheeler,506
+State,Goa,,2024,EV four wheeler,650
+State,Goa,,2025,electric four wheeler,874
+State,Goa,,2026,electric_four_wheeler,1678
+State,Gujarat,,2017,two_wheeler,800155
+State,Gujarat,,2018,two_wheeler,975488
+State,Gujarat,,2019,two_wheeler,844137
+State,Gujarat,,2020,two_wheeler,647977
+State,Gujarat ,,2021,two_wheeler,
+State,Gujarat,,2022,two_wheeler,894240
+State,Gujarat,,2023,two_wheeler,
+State,Gujarat,,2024,two_wheeler,
+State,Gujarat,,2025,two_wheeler,1003583
+State,Gujarat,,2026,two_wheeler,973965
+State,Gujarat,,2017,four_wheeler ,176779
+State,Gujarat,,2018,four_wheeler,null
+State,Gujarat,,2019,four_wheeler,168323
+State ,Gujarat,,2020,four_wheeler,134157
+State,Gujarat,,2021,four_wheeler,161193
+State,Gujarat,,2022,four_wheeler,204510
+State,Gujarat,,2023,Four_Wheeler,220839
+STATE,Gujarat,,2024,four_wheeler,253224
+State,GUJARAT,,2025,four_wheeler, 253057 
+State,Gujarat,,2026,four_wheeler,255180
+State,Gujarat,,2017,commercial_goods,65362
+State,Gujarat,,2018,commercial_goods,72193
+State,Jharkhand,,2019,four_wheeler,77757
+State,GUJARAT,,2019,commercial_goods,60534
+State,Gujarat,,2020,commercial_goods,35350
+State,Gujarat,,2021,commercial_goods,52700
+State,Gujarat,,2022,commercial_goods,66750
+State,Gujarat,,2023,commercial_goods ,77686
+State,Gujarat,,2024,Commercial_Goods,
+State,Gujarat,,2025,commercial_goods,73528
+State,Gujarat,,2026,commercial_goods,85046
+State,Gujarat,,2017,electric_two_wheeler,1003
+State,gujarat,,2018,electric_two_wheeler ,1623
+State,Telangana,,2026,commercial_goods ,
+State,Gujarat,,2019,electric_two_wheeler,4347
+State,Gujarat,,2020,electric_two_wheeler,4899
+State,Gujarat,,2021,electric two wheeler,10841
+State,Gujarat,,2022,electric_two_wheeler,36725
+State,Gujarat,,2023,electric_two_wheeler,78292
+State,Gujarat ,,2024,electric_two_wheeler,70717
+State,Gujarat,,2025,electric_two_wheeler,101011
+State,Mizoram,,2018,commercial_goods,784
+State,Gujarat,,2026,electric_two_wheeler,131770
+State,Arunachal Pradesh,,2024,two_wheeler,14935
+State,Gujarat,,2017,electric_four_wheeler,89
+State,Gujarat,,2018,electric_four_wheeler, 136 
+State,Gujarat,,2019,electric_four_wheeler,274
+State ,Gujarat,,2020,electric_four_wheeler,503
+State,Gujarat,,2021,electric_four_wheeler,790
+State,Gujarat,,2022,electric_four_wheeler,3064
+State,Gujarat,,2023,electric_four_wheeler, 5810 
+State,Gujarat,,2024,electric_four_wheeler,12943
+State,Gujarat,,2025,electric_four_wheeler, 16899 
+State,Gujarat,,2026,electric_four_wheeler,25433
+State,Haryana,,2017,two_wheeler,546316
+State,Haryana,,2018,two_wheeler,
+State,Haryana,,2019,two_wheeler,511103
+State ,Haryana,,2020,two_wheeler,390949
+State,Haryana,,2021,two_wheeler,455110
+State,Haryana,,2022,two_wheeler,523710
+State,Haryana,,2023,two_wheeler,596069
+State,Karnataka,,2026,four_wheeler,350820
+STATE,Haryana,,2024,two wheeler,487395
+State,Haryana,,2025,two_wheeler,572326
+State,Haryana,,2026,two_wheeler,634376
+State,Haryana,,2017,four_wheeler,105581
+State,Haryana,,2018,four_wheeler ,
+State,Haryana,,2019,four_wheeler,110186
+State,Haryana,,2020,four_wheeler,79043
+State,Haryana,,2021,four_wheeler,96877
+State,Haryana,,2022,four_wheeler,123926
+State,Lakshadweep,,2019,electric_four_wheeler,0
+State,haryana,,2023,four_wheeler,
+State,Haryana,,2024,four_wheeler,
+State,HARYANA,,2025,four_wheeler,152410
+State,Haryana,,2026,four_wheeler,160170
+State,Tamil Nadu,,2025,four_wheeler,435480
+State,Haryana ,,2017,commercial_goods,32338
+State,Haryana,,2018,commercial_goods,95055
+State,Haryana,,2019,commercial_goods,31478
+State,Kerala,,2021,electric_four_wheeler,412
+State,Haryana,,2020,commercial_goods,20095
+State,Haryana,,2021,commercial_goods,24134
+State,Haryana,,2022,commercial_goods,30018
+State,Haryana,,2023,commercial_goods,33305
+State,Haryana,,2024,commercial_goods,34952
+CITY,Maharashtra,MUMBAI,2018,commercial_goods,22169
+State,Haryana,,2025,commercial_goods,39080
+State,Haryana,,2026,commercial_goods,38895
+State,Haryana,,2017,electric_two_wheeler,341
+State,Haryana,,2018,electric_two_wheeler,583
+City,Tamil Nadu,Madras,2022,electric_two_wheeler,14541
+State,Haryana,,2019,electric_two_wheeler,1212
+State,Haryana,,2020,electric_two_wheeler,2618
+State,Haryana,,2021,electric_two_wheeler,3929
+State,Haryana,,2022,electric_two_wheeler,9434
+State,Haryana,,2023,electric_two_wheeler,24759
+State,Haryana,,2024,electric_two_wheeler,27816
+State,Haryana,,2025,electric_two_wheeler,37124
+State,Haryana,,2026,Electric_Two_Wheeler,42883
+State,Haryana,,2017,electric_four_wheeler,22
+State,Haryana,,2018,electric_four_wheeler,45
+State,Haryana,,2019,electric_four_wheeler,80
+State,Haryana,,2020,electric_four_wheeler,138
+State,Haryana,,2021,electric_four_wheeler,289
+State,Haryana,,2022,electric four wheeler,1202
+State,Haryana,,2023,electric_four_wheeler ,2426
+State,Haryana,,2024,electric_four_wheeler,3426
+State,Haryana,,2025,electric_four_wheeler,7115
+State,Haryana,,2026,electric_four_wheeler,14156
+State,Himachal Pradesh,,2017,two_wheeler,91467
+State,Himachal Pradesh,,2018,two_wheeler,84181
+STATE,Himachal Pradesh,,2019,two_wheeler,87463
+State,Himachal Pradesh,,2020,two_wheeler,
+State,Himachal Pradesh,,2021,two wheeler,67775
+State,Himachal Pradesh,,2022,Two_Wheeler,81630
+State,Himachal Pradesh,,2023,two_wheeler,91419
+State,Himachal Pradesh,,2024,two_wheeler,83728
+State,Telangana,,2017,electric_four_wheeler,47
+State,Himachal Pradesh,,2025,two_wheeler,91476
+State,Himachal Pradesh,,2026,two_wheeler,103895
+State,Himachal Pradesh,,2017,four_wheeler,22028
+State,Himachal Pradesh,,2018,four_wheeler,23499
+State,Himachal Pradesh,,2019,four_wheeler,18548
+State,Himachal Pradesh,,2020,four_wheeler,15561
+State,Himachal Pradesh,,2021,four_wheeler,17191
+State,Himachal Pradesh,,2022,four_wheeler,26873
+State,Himachal Pradesh,,2023,four_wheeler,23983
+State,Himachal Pradesh,,2024,four_wheeler,25804
+City,Maharashtra,MUMBAI,2026,electric_two_wheeler,67661
+State,Himachal Pradesh,,2025,four_wheeler,29401
+State,Rajasthan,,2018,four_wheeler,134368
+State,Himachal Pradesh,,2026,four_wheeler,33671
+State,Himachal Pradesh,,2017,commercial_goods,6599
+City,Maharashtra,Mumbai,2023,electric_two_wheeler,32949
+State,Himachal Pradesh,,2018,commercial_goods,7261
+City ,Karnataka,Bengaluru,2022,two_wheeler,390163
+STATE,Himachal Pradesh,,2019,commercial_goods,6147
+State,HIMACHAL PRADESH,,2020,Commercial_Goods,3550
+State,Himachal Pradesh,,2021,commercial_goods,4894
+State,Himachal Pradesh,,2022,commercial_goods,5933
+State,Himachal Pradesh,,2023,commercial_goods,6600
+State,Himachal Pradesh,,2024,commercial_goods,7716
+State,Himachal Pradesh,,2025,commercial_goods,7188
+State,Himachal Pradesh,,2026,Commercial_Goods,8379
+State,Himachal Pradesh,,2017,electric_two_wheeler,56
+State,Himachal Pradesh,,2018,electric_two_wheeler,126
+State,Himachal Pradesh,,2019,electric_two_wheeler,225
+State,Himachal Pradesh,,2020,electric_two_wheeler,415
+State, Himachal Pradesh,,2021,electric_two_wheeler,731
+State,Himachal Pradesh,,2022,electric_two_wheeler,2137
+State,Himachal Pradesh,,2023,electric_two_wheeler,3382
+State,Himachal Pradesh,,2024,electric_two_wheeler,4778
+State, Himachal Pradesh,,2025,electric_two_wheeler,5441
+STATE,Himachal Pradesh,,2026,electric_two_wheeler,7246
+State,Himachal Pradesh,,2017,electric_four_wheeler ,
+State,Himachal Pradesh,,2018,electric_four_wheeler ,7
+State,Himachal Pradesh,,2019,electric_four_wheeler,12
+State,Himachal Pradesh,,2020,electric_four_wheeler,17
+State,Himachal Pradesh,,2021,electric_four_wheeler,32
+State,Kerala,,2020,electric_two_wheeler,3332
+State,Himachal Pradesh,,2022,electric_four_wheeler,131
+State,Himachal Pradesh,,2023,electric_four_wheeler,
+State,Himachal Pradesh,,2024,electric_four_wheeler,562
+State,Himachal Pradesh,,2025,electric_four_wheeler,915
+State,Himachal Pradesh,,2026,electric_four_wheeler,1879
+State,Jammu & Kashmir,,2017,two_wheeler,128353
+State,Jammu & Kashmir,,2018,two_wheeler,142216
+State,Jammu & Kashmir,,2019,two_wheeler,138595
+State,Maharashtra,,2017,electric_four_wheeler ,188
+State,Dadra  &  Nagar  Haveli  and  Daman  &  Diu,,2026,four_wheeler,4898
+State,Jammu & Kashmir,,2020,two_wheeler,108743
+State,Jammu & Kashmir,,2021,two_wheeler,105048
+state,Jammu & Kashmir,,2022,Two Wheeler,128298
+State,Jammu & Kashmir,,2023,two_wheeler,127035
+State,Jammu & Kashmir,,2024,two_wheeler,177923
+State,Jammu & Kashmir ,,2025,two_wheeler,139059
+State,Jammu & Kashmir,,2026,two_wheeler,149705
+State,Jammu & Kashmir,,2017,four_wheeler,55068
+State,Jammu & Kashmir,,2018,four_wheeler,18395
+State,Jammu & Kashmir,,2019,four_wheeler,20602
+State,Jammu & Kashmir,,2020,four_wheeler,16330
+State,Jammu & Kashmir,,2021,four_wheeler,16746
+State,Jammu & Kashmir,,2022,four_wheeler,20096
+State,Jammu & Kashmir,,2023,four_wheeler,21714
+State,Jammu & Kashmir,,2024,four_wheeler,26113
+State,Jammu & Kashmir,,2025,four_wheeler,26750
+State,Jammu & Kashmir,,2026,four_wheeler,27229
+State,Jammu & Kashmir,,2017,commercial_goods,6101
+State,Jammu & Kashmir,,2018,commercial_goods,6730
+State,Jammu & Kashmir,,2019,commercial_goods,6002
+State,Jammu & Kashmir,,2020,commercial_goods,3564
+State,Jammu & Kashmir,,2021,commercial_goods ,4458
+State,JAMMU & KASHMIR,,2022,commercial_goods,6392
+State,Jammu & Kashmir,,2023,commercial_goods,6886
+State,Jammu & Kashmir,,2024,commercial_goods,7657
+State,Jammu & Kashmir,,2025,commercial_goods,7883
+State,Jammu & Kashmir,,2026,commercial_goods,7046
+State,Jammu & Kashmir,,2017,electric two wheeler,109
+State,Jammu & Kashmir,,2018,electric_two_wheeler,231
+State,Jammu & Kashmir,,2019,electric_two_wheeler,446
+State,Jammu & Kashmir,,2020,electric_two_wheeler,817
+State,Jammu & Kashmir,,2021,electric_two_wheeler,1552
+STATE,Jammu & Kashmir,,2022,electric_two_wheeler,4422
+State,Jammu & Kashmir,,2023,electric_two_wheeler,8265
+State,Jammu & Kashmir,,2024,electric_two_wheeler,10444
+State,Jammu & Kashmir,,2025,electric two wheeler,15189
+State,Jammu & Kashmir,,2026,electric_two_wheeler,17789
+State,Jammu and Kashmir,,2017,electric_four_wheeler,5
+State,Jammu & Kashmir,,2018,electric_four_wheeler,10
+State,Jammu & Kashmir,,2019,electric_four_wheeler,17
+City,West Bengal,Kolkata,2017,Commercial_Goods,13179
+State,Jammu & Kashmir,,2020,electric_four_wheeler,23
+State,JAMMU & KASHMIR,,2021,electric_four_wheeler,44
+State,Jammu & Kashmir,,2022,electric_four_wheeler,188
+State,Jammu & Kashmir,,2023,electric_four_wheeler, 512 
+State,Jammu & Kashmir,,2024,electric_four_wheeler ,832
+State,Jammu & Kashmir,,2025,electric_four_wheeler,1563
+State,Kerala,,2023,electric_four_wheeler,
+State,Jammu & Kashmir,,2026,electric_four_wheeler,1530
+State,Jharkhand,,2017,two_wheeler,431224
+state,Jharkhand,,2018,two_wheeler,454262
+State,Jharkhand,,2019,two_wheeler,420346
+State,Jharkhand,,2020,two wheeler,1654580
+State,Jharkhand,,2021,two_wheeler,392583
+State,Jharkhand,,2022,two_wheeler,430653
+State,West Bengal,,2020,two_wheeler,916084
+State,Jharkhand,,2023,two_wheeler,481946
+State,Jharkhand,,2024,two_wheeler,441707
+State,Jharkhand,,2025,two_wheeler,502736
+State,Jharkhand,,2026,two_wheeler,592742
+State,Jharkhand,,2017,four_wheeler,69614
+State,Jharkhand,,2018,four_wheeler,72221
+State,Jharkhand,,2019,four_wheeler,
+State,Jharkhand,,2020,four_wheeler,60064
+State,Jharkhand,,2021,four_wheeler,70777
+State,Jharkhand,,2022,four_wheeler,84962
+State,Mizoram,,2021,four_wheeler,n/a
+State,Jharkhand,,2023,four_wheeler,97263
+State,Jharkhand,,2024,four_wheeler,"97,568"
+State,Jharkhand,,2025,four_wheeler,99311
+State ,Jharkhand,,2026,four_wheeler,103563
+State,Jharkhand,,2017,Commercial_Goods,16899
+State,Jharkhand,,2018,Commercial_Goods,
+State,Jharkhand,,2019,commercial_goods ,40212
+State,Jharkhand,,2020,commercial_goods,
+State,Jharkhand,,2021,commercial_goods ,15137
+State,Jharkhand,,2022,commercial_goods,21413
+State,Jharkhand,,2023,commercial_goods,"20,263"
+State,Jharkhand,,2024,commercial_goods,22699
+State,Jharkhand,,2025,commercial_goods,23671
+State,Jharkhand,,2026,commercial_goods,23894
+State,Jharkhand,,2017,electric_two_wheeler,503
+State,Jharkhand,,2018,electric_two_wheeler,962
+City,Maharashtra,MUMBAI,2023,commercial_goods,21973
+State,Jharkhand,,2019,electric_two_wheeler,1880
+State,Jharkhand,,2020,electric_two_wheeler,2615
+State,Jharkhand,,2021,electric_two_wheeler,5142
+State,Jharkhand,,2022,electric_two_wheeler,11959
+State,Jharkhand,,2023,electric_two_wheeler,25691
+State,Jharkhand,,2024,electric_two_wheeler,33954
+State,Assam,,2022,commercial_goods,21630
+State,Jharkhand,,2025,electric_two_wheeler,
+STATE,Jharkhand,,2026,electric_two_wheeler,249188
+State, Andaman & Nicobar Islands,,2022,two_wheeler,9443
+State,Jharkhand,,2017,electric_four_wheeler,8
+State,Jharkhand,,2018,electric_four_wheeler,
+State,Jharkhand,,2019,electric_four_wheeler,26
+State,Madhya Pradesh,,2022,electric_four_wheeler,767
+State,Jharkhand,,2020,electric_four_wheeler,33
+State,Jharkhand,,2021,electric_four_wheeler,73
+State,Jharkhand,,2022,electric_four_wheeler,248
+State,Jharkhand,,2023,electric_four_wheeler,715
+State,Jharkhand,,2024,electric_four_wheeler,1156
+State,West Bengal,,2026,two_wheeler,1452672
+State,Jharkhand,,2025,electric_four_wheeler,2226
+State,Jharkhand,,2026,electric_four_wheeler,2735
+State,KARNATAKA,,2017,two_wheeler,1018788
+State,Karnataka,,2018,two_wheeler,998387
+STATE,Karnataka,,2019,two_wheeler,1105434
+State,Karnataka,,2020,two_wheeler,886194
+State,Karnataka,,2021,two_wheeler,914183
+State,Karnataka,,2022,two_wheeler,301294
+State,Karnataka,,2023,two_wheeler,1262444
+State,Kerala ,,2026,two_wheeler ,936737
+State,Karnataka,,2024,two_wheeler,1203122
+State,Karnataka,,2025,two_wheeler,1262552
+State,Karnataka,,2026,two_wheeler,1368831
+State,Karnataka,,2017,four_wheeler,208712
+State,Goa,,2025,electric_two_wheeler,3184
+State,Karnataka,,2018,four_wheeler,245858
+State,Karnataka,,2019,four_wheeler,227285
+State,Karnataka,,2020,four_wheeler,161743
+State,Karnataka,,2021,four_wheeler, 197159 
+State,karnataka,,2022,four_wheeler,278218
+State,Karnataka,,2023,four_wheeler,288483
+State,Karnataka,,2024,four_wheeler,302266
+State,Karnataka,,2025,four_wheeler,n/a
+State,Karnataka,,2026,four_wheeler,350820
+State,Karnataka ,,2017,commercial_goods,61433
+State,Karnataka ,,2018,commercial_goods,67633
+State,Karnataka,,2019,commercial_goods,64576
+State,Karnataka,,2020,commercial_goods,39648
+State,Karnataka,,2021,commercial_goods,44270
+State,Karnataka,,2022,commercial_goods,57024
+state,Gujarat,,2023,electric_two_wheeler,75294
+State,Karnataka,,2023,commercial_goods,68163
+State,Karnataka,,2024,commercial_goods,72427
+State,Chandigarh ,,2026,electric_two_wheeler,3829
+State,Karnataka,,2025,commercial_goods,not available
+State,Karnataka,,2026,commercial_goods,87875
+State,Karnataka,,2017,electric_two_wheeler, 2227 
+State,Sikkim,,2026,electric_two_wheeler,1352
+State,Karnataka,,2018,electric_two_wheeler,4916
+State,Karnataka,,2019,EV two wheeler,7673
+State,Karnataka,,2020,electric_two_wheeler,13493
+State,Karnataka,,2021,electric_two_wheeler,34489
+State,Karnataka,,2022,electric_two_wheeler,247692
+State,Karnataka,,2024,Electric_Four_Wheeler,22702
+State,Karnataka,,2023,electric_two_wheeler,131832
+State,Karnataka,,2024,electric_two_wheeler,178869
+State,Karnataka,,2025,electric_two_wheeler,285840
+State,Karnataka,,2026,electric_two_wheeler,296762
+State,Karnataka,,2017,electric_four_wheeler,
+State,Karnataka ,,2018,electric_four_wheeler,258
+State,Karnataka,,2019,electric_four_wheeler,493
+State,Karnataka,,2020,electric_four_wheeler,755
+State,Karnataka,,2021,electric_four_wheeler,1716
+State,Odisha,,2023,two_wheeler,396561
+State,Karnataka,,2022,electric_four_wheeler,4703
+State,Karnataka,,2023,electric_four_wheeler,11490
+State,Karnataka,,2024,Electric_Four_Wheeler,22702
+State,Karnataka,,2025,electric_four_wheeler,35009
+State,Karnataka,,2026,electric_four_wheeler,51371
+State,Kerala,,2017,two_wheeler,692400
+State,Kerala,,2018,two_wheeler,739496
+State,Kerala,,2019,two_wheeler,762270
+State,Kerala,,2020,two_wheeler,566187
+State,Sikkim,,2023,commercial_goods,1010
+State,Kerala,,2021,two_wheeler,658230
+State,Kerala,,2022,two_wheeler,690212
+State,Kerala,,2023,two_wheeler,809816
+State,Kerala,,2024,two_wheeler,842523
+State ,Kerala,,2025,two_wheeler,908001
+State,Kerala ,,2026,two_wheeler ,936737
+State,Kerala,,2017,four_wheeler,104113
+State,Kerala,,2018,four_wheeler,105930
+State ,Kerala,,2019,four_wheeler,104615
+State,West Bengal,,2020,commercial_goods,40842
+State,Kerala,,2020,four_wheeler,84554
+State,Kerala,,2021,four_wheeler,93239
+State,Kerala,,2022,four_wheeler,119645
+State,Goa,,2018,four_wheeler,10244
+State,Kerala,,2023,four_wheeler,143393
+State,Kerala,,2024,four_wheeler,152292
+State,Kerala,,2025,four_wheeler,144786
+State,Kerala,,2026,four_wheeler,160049
+State,Kerala,,2017,commercial_goods,27328
+State,Kerala,,2018,commercial_goods,26151
+State,Uttar Pradesh,,2021,commercial_goods,102009
+State,Kerala,,2019,commercial_goods,27733
+State,Kerala,,2020,commercial_goods,17675
+State,Kerala,,2021,commercial_goods,23243
+State,Kerala,,2022,commercial_goods,33030
+State,Kerala,,2023,commercial_goods,30715
+State,Kerala,,2024,commercial_goods,33029
+state,Kerala,,2025,commercial_goods,
+State,Karnataka,,2026,electric_four_wheeler,51371
+State,Kerala,,2026,commercial_goods,37016
+State,Kerala,,2017,electric_two_wheeler,459
+State,Kerala,,2018,electric two wheeler,904
+State,Kerala,,2019,electric_two_wheeler,2277
+State,KERALA,,2020,electric_two_wheeler,3337
+State,Kerala,,2021,electric_two_wheeler,6025
+State,Kerala,,2022,electric_two_wheeler,14943
+State,Kerala,,2023,electric_two_wheeler,35547
+State,Kerala,,2024,electric_two_wheeler,40517
+State,Uttar Pradesh,,2026,two_wheeler,3388302
+State,Kerala,,2025,electric_two_wheeler,47798
+State,Kerala,,2026,electric_two_wheeler,54198
+State,Kerala,,2017,electric_four_wheeler,34
+State,Kerala,,2018,electric_four_wheeler,77
+State,Kerala ,,2019,electric_four_wheeler,194
+State,Kerala,,2020,electric_four_wheeler,228
+State,Kerala,,2021,electric_four_wheeler,412
+State,Kerala,,2022,electric_four_wheeler,1393
+State,Kerala,,2023,electric_four_wheeler,
+State,Kerala,,2024,electric_four_wheeler,
+State,Kerala,,2025,electric_four_wheeler,-12981
+State,Kerala,,2026,electric_four_wheeler,19218
+State,Ladakh,,2017,two_wheeler,3878
+State,ladakh,,2018,two_wheeler,3902
+State,Ladakh,,2019,two_wheeler,3989
+State,Ladakh,,2020,two_wheeler,3071
+State,Ladakh,,2021,two_wheeler,3210
+State,Ladakh,,2022,two_wheeler,4283
+State,Ladakh,,2023,two_wheeler,
+State,Ladakh,,2024,two_wheeler,4545
+State,Ladakh,,2025,two_wheeler,3771
+State,Ladakh,,2026,two_wheeler,5073
+State,Jharkhand,,2017,electric_four_wheeler,8
+State,Ladakh,,2017,four_wheeler,697
+State,Ladakh,,2026,two_wheeler,5073
+State,Ladakh ,,2018,four_wheeler,677
+State,Ladakh,,2019,four_wheeler,667
+State,Ladakh,,2020,four_wheeler,501
+State,Ladakh,,2021,four_wheeler,567
+State,Ladakh,,2022,four_wheeler,771
+State,Ladakh,,2023,four_wheeler,808
+State,Ladakh,,2024,four_wheeler,839
+State,Ladakh,,2025,four_wheeler,970
+State,Ladakh ,,2026,four_wheeler,
+State,Ladakh,,2017,commercial_goods,166
+State,Ladakh,,2018,commercial_goods,185
+State,Bihar,,2024,four_wheeler,
+State,Ladakh,,2019,Commercial_Goods,170
+State,Ladakh,,2020,commercial_goods,118
+State,Ladakh,,2021,commercial_goods,137
+State,Ladakh,,2022,commercial_goods,189
+State,Ladakh,,2023,commercial_goods,--
+State,Ladakh,,2024,commercial_goods,214
+State,Ladakh,,2025,commercial_goods,239
+State,Ladakh,,2026,commercial_goods,228
+State,Ladakh,,2017,electric_two_wheeler,2
+State,Ladakh,,2018,electric_two_wheeler,5
+State,Ladakh,,2019,electric_two_wheeler,12
+State,Ladakh,,2020,electric_two_wheeler,14
+State,Ladakh,,2021,electric_two_wheeler,32
+State ,Ladakh,,2022,electric_two_wheeler,79
+state,Ladakh,,2023,electric_two_wheeler,143
+State,Ladakh,,2024,electric_two_wheeler,192
+State,Ladakh,,2025,electric_two_wheeler,312
+State,Ladakh,,2026,electric_two_wheeler,344
+State,Ladakh,,2017,electric_four_wheeler,0
+State,Ladakh,,2018,electric_four_wheeler,0
+State,Ladakh,,2019,electric_four_wheeler,0
+State,Ladakh,,2020,electric_four_wheeler,
+State,Ladakh,,2021,electric_four_wheeler,1
+State,LADAKH,,2022,electric_four_wheeler,3
+State,Ladakh,,2023,electric_four_wheeler,8
+State,Ladakh,,2024,electric_four_wheeler,10
+State,Ladakh,,2025,Electric_Four_Wheeler,21
+State,Puducherry,,2024,electric_two_wheeler,1794
+State,Ladakh,,2026,electric_four_wheeler,37
+State,Lakshadweep,,2017,two_wheeler,645
+State,Gujarat,,2018,two_wheeler,975488
+State,Lakshadweep,,2018,two_wheeler ,608
+State,Lakshadweep,,2019,two_wheeler,642
+State,Lakshadweep,,2020,two_wheeler,579
+State,Lakshadweep,,2021,two_wheeler,592
+State,Lakshadweep,,2022,two_wheeler,610
+STATE,Lakshadweep,,2023,two wheeler,668
+State,Lakshadweep,,2024,two_wheeler,711
+State,Lakshadweep,,2025,two_wheeler,779
+State,Lakshadweep,,2026,two_wheeler,
+state,Lakshadweep,,2017,four_wheeler,154
+State,Lakshadweep,,2018,four_wheeler,159
+State,Lakshadweep,,2019,four_wheeler,132
+State,Lakshadweep,,2020,four_wheeler,99
+State,Lakshadweep,,2021,four_wheeler,137
+State,Lakshadweep,,2022,four_wheeler,152
+State,Telangana,,2019,commercial_goods,26069
+State,lakshadweep,,2023,four_wheeler,188
+State,Lakshadweep,,2024,four_wheeler,201
+State,Lakshadweep,,2025,four_wheeler,185
+State,Sikkim,,2017,electric_four_wheeler ,2
+State,Lakshadweep,,2026,four_wheeler,195
+State,Lakshadweep,,2017,commercial_goods,
+State,Lakshadweep,,2018,commercial_goods,55
+State,Lakshadweep,,2019,commercial_goods,52
+State,Lakshadweep,,2020,commercial_goods,32
+State,Lakshadweep,,2021,commercial_goods,NA
+State,Chandigarh,,2025,four_wheeler,11934
+State,Lakshadweep,,2022,commercial_goods,47
+State, Lakshadweep,,2023,commercial_goods,52
+State,Lakshadweep,,2024,commercial_goods,56
+City ,Tamil Nadu,Madras,2025,commercial_goods,24797
+State,Lakshadweep,,2025,commercial_goods,61
+State,Lakshadweep,,2026,commercial_goods,64
+State,Lakshadweep,,2017,electric_two_wheeler,0
+state,Lakshadweep,,2018,electric_two_wheeler,1
+State,Lakshadweep,,2019,electric_two_wheeler,1
+State,Lakshadweep,,2020,electric_two_wheeler,2
+State,Lakshadweep,,2021,electric two wheeler,3
+State,Lakshadweep,,2022,electric_two_wheeler, 12 
+State,Lakshadweep,,2023,electric_two_wheeler,18
+State,Lakshadweep,,2024,electric_two_wheeler,24
+State,Lakshadweep,,2025,electric_two_wheeler,31
+State,Lakshadweep,,2026,electric_two_wheeler,36
+State,Lakshadweep,,2017,electric_four_wheeler,0
+State,Lakshadweep,,2018,electric_four_wheeler,
+State,Lakshadweep,,2019,electric_four_wheeler ,0
+state,Lakshadweep,,2020,electric_four_wheeler,
+State ,Lakshadweep,,2021,electric_four_wheeler,0
+State,Lakshadweep,,2022,electric_four_wheeler,1
+State,Lakshadweep,,2023,electric_four_wheeler,2
+State,Lakshadweep ,,2024,electric_four_wheeler,2
+State,Lakshadweep,,2025,electric_four_wheeler,4
+state,Lakshadweep,,2026,electric_four_wheeler,5
+State,Madhya Pradesh,,2017,two_wheeler,912967
+State,Madhya Pradesh,,2018,two_wheeler,
+State,Madhya Pradesh,,2019,two_wheeler,1005823
+State,Madhya Pradesh,,2020,two_wheeler,737559
+state,Madhya Pradesh,,2021,two_wheeler,995759
+State,Madhya Pradesh,,2022,two_wheeler,1246598
+State,Madhya Pradesh,,2023,two_wheeler,1293112
+State,Madhya Pradesh,,2024,two_wheeler,1215127
+State,Madhya  Pradesh,,2025,two_wheeler,1285428
+State,Madhya Pradesh,,2026,TWO_WHEELER,1433798
+State,Madhya Pradesh,,2017,four_wheeler,117936
+State,Madhya Pradesh,,2018,four_wheeler,28011
+STATE,Madhya Pradesh,,2019,four_wheeler,108782
+State,Madhya Pradesh,,2020,four_wheeler,84475
+State,MP,,2021,four_wheeler,108646
+State,Madhya Pradesh,,2022,four_wheeler,132546
+State,Madhya Pradesh,,2023,four_wheeler,152114
+State,Madhya Pradesh,,2024,four_wheeler,175912
+STATE,Madhya Pradesh,,2025,four_wheeler,178395
+State ,Madhya Pradesh,,2026,four_wheeler, 179152 
+State,Madhya Pradesh,,2017,commercial_goods,54549
+State,Madhya Pradesh,,2018,commercial_goods,51892
+State,Madhya Pradesh,,2019,commercial_goods,54535
+state,Madhya Pradesh,,2020,commercial_goods,32085
+State,Madhya Pradesh,,2021,commercial_goods,51583
+State,Madhya Pradesh,,2022,commercial_goods,48048
+State,Madhya Pradesh,,2023,commercial_goods,56074
+State,Andhra Pradesh,,2022,commercial_goods,35605
+State,Madhya Pradesh,,2024,commercial_goods,63329
+State,Madhya Pradesh,,2025,commercial_goods,65545
+State,Madhya Pradesh,,2026,commercial_goods,77239
+State,Madhya Pradesh,,2017,electric_two_wheeler,484
+State,Madhya Pradesh,,2018,electric_two_wheeler,1157
+State,Uttar Pradesh,,2025,commercial_goods,172152
+State,Madhya Pradesh,,2019,electric_two_wheeler,2446
+State,Madhya Pradesh,,2020,electric_two_wheeler,
+State,Madhya Pradesh,,2021,EV two wheeler,5739
+State,Madhya Pradesh,,2022,electric_two_wheeler,
+State,Madhya Pradesh,,2023,EV two wheeler,null
+State,arunachal pradesh,,2020,commercial_goods,566
+State,Madhya Pradesh,,2024,electric_two_wheeler,47438
+State,Madhya Pradesh,,2025,electric_two_wheeler,58374
+State,Madhya Pradesh,,2026,electric_two_wheeler,73402
+State,Madhya Pradesh,,2017,electric_four_wheeler,19
+State,Madhya Pradesh,,2018,electric_four_wheeler,
+State,Madhya Pradesh,,2019,electric_four_wheeler,76
+State,Madhya Pradesh,,2020,electric_four_wheeler,105
+State,Madhya Pradesh,,2021,electric_four_wheeler,208
+State,Madhya Pradesh,,2022,electric_four_wheeler,767
+state,Madhya Pradesh,,2023,electric_four_wheeler,2177
+State,Karnataka,,2019,electric_four_wheeler,493
+State,Madhya Pradesh,,2024,electric_four_wheeler,"3,974"
+State,Madhya Pradesh,,2025,electric_four_wheeler,6489
+State,Madhya Pradesh,,2026,electric_four_wheeler,9583
+State,Maharashtra,,2017,two_wheeler,1406588
+State,Maharashtra,,2018,two_wheeler,1681628
+State,Maharashtra,,2019,two_wheeler,1462623
+State,Maharashtra,,2020,two_wheeler,1106284
+State,Maharashtra,,2021,two_wheeler,
+State,Maharashtra,,2022,two_wheeler,4953712
+State,Maharashtra,,2023,two_wheeler,1472051
+State,Maharashtra,,2024,two_wheeler,
+State,Maharashtra,,2025,two_wheeler,
+State,Maharashtra,,2026,two_wheeler,1918728
+State,Maharashtra,,2017,four_wheeler,336908
+State,Maharashtra,,2018,four_wheeler,308522
+State,Maharashtra,,2019,four_wheeler,305070
+State,Maharashtra,,2020,four_wheeler,231263
+State,Maharashtra,,2021,four_wheeler,250709
+State,West Bengal,,2021,four_wheeler,148076
+State,Maharashtra,,2022,four_wheeler,354672
+State,Maharashtra,,2023,four_wheeler,365033
+State,Maharashtra,,2024,four_wheeler,390814
+State,Jharkhand,,2019,electric_four_wheeler,26
+State,Maharashtra,,2025,four_wheeler, 392350 
+State,Maharashtra,,2026,four_wheeler,434156
+State,Maharashtra,,2017,commercial_goods,138101
+State,Maharashtra,,2018,commercial_goods,137025
+state,Maharashtra,,2019,commercial_goods,
+State,Maharashtra,,2020,commercial_goods,71970
+State,Maharashtra,,2021,commercial_goods,101608
+State,Maharashtra,,2022,commercial_goods,145135
+State,Maharashtra,,2023,commercial_goods,148995
+State,Maharashtra,,2024,commercial_goods,149837
+State,Maharashtra,,2025,commercial_goods,169004
+State,Maharashtra,,2026,commercial_goods,161534
+State,maharashtra,,2017,electric_two_wheeler,2782
+State,Maharashtra,,2018,electric_two_wheeler,5405
+State,Tamil Nadu,,2024,electric_two_wheeler,89570
+State,Maharashtra,,2019,electric_two_wheeler,12910
+State,Maharashtra,,2020,electric_two_wheeler,12808
+State,Maharashtra,,2021,electric_two_wheeler,44276
+State,Maharashtra,,2022,electric_two_wheeler,89640
+state,Maharashtra,,2023,electric_two_wheeler,
+State,Maharashtra,,2024,electric_two_wheeler,253869
+State,Maharashtra,,2025,electric_two_wheeler,
+State,Jharkhand,,2022,electric_four_wheeler,248
+State,Maharashtra,,2026,electric_two_wheeler,318049
+State,Maharashtra,,2017,electric_four_wheeler ,188
+State,Maharashtra,,2018,electric_four_wheeler,414
+State, Maharashtra,,2019,electric_four_wheeler,655
+State,Manipur,,2019,two_wheeler,35644
+State,Maharashtra,,2020,electric_four_wheeler,not available
+State,Maharashtra,,2021,electric_four_wheeler,"2,293"
+State,Maharashtra,,2022,Electric_Four_Wheeler,"9,367"
+State,Chandigarh,,2024,four_wheeler,11242
+State,Maharashtra,,2023,electric_four_wheeler,
+State,Maharashtra,,2024,electric_four_wheeler,33013
+State,Dadra & Nagar Haveli and Daman & Diu,,2017,two_wheeler,21728
+State,Maharashtra,,2025,electric_four_wheeler,45647
+State,Maharashtra,,2026,electric_four_wheeler,66468
+State,Manipur,,2017,two_wheeler,41890
+State,Odisha,,2022,two_wheeler,416356
+State,Manipur,,2018,two_wheeler,38277
+State,Manipur,,2019,two_wheeler,35644
+State,Manipur,,2020,two_wheeler,31086
+State,Manipur ,,2021,two_wheeler,30487
+State,Manipur,,2022,two_wheeler, 33853 
+State,manipur,,2023,two_wheeler,37959
+State,Sikkim,,2022,commercial goods,853
+State,Manipur,,2024,two_wheeler,39785
+State,Manipur,,2025,two_wheeler,41641
+State,Manipur,,2026,two_wheeler,48738
+State,Manipur,,2017,four_wheeler,"6,440"
+State,Manipur,,2018,four_wheeler,
+State,Manipur,,2019,four_wheeler,6124
+State,Manipur,,2020,four_wheeler,4413
+State,Manipur,,2021,Four_Wheeler,5406
+State,Manipur,,2022,four_wheeler,6748
+State,Manipur,,2023,four_wheeler,7346
+State,Manipur,,2024,four_wheeler,7591
+State,Manipur,,2025,four_wheeler,8015
+State,Manipur,,2026,four_wheeler,7574
+State,Manipur ,,2017,commercial_goods,1171
+State,Manipur,,2018,commercial_goods,1698
+State,Manipur,,2019,commercial_goods,1164
+State,Manipur,,2020,commercial_goods,765
+State,Manipur,,2021,commercial_goods,891
+State,Manipur,,2022,commercial_goods,1239
+State,Manipur,,2023,commercial_goods,1271
+State,Manipur,,2024,commercial_goods,1367
+State,Manipur,,2025,commercial_goods,1553
+State,Manipur,,2026,commercial_goods,1543
+State,Manipur,,2017,electric_two_wheeler,30
+State,Manipur,,2018,EV two wheeler,45
+State,Manipur,,2019,electric_two_wheeler,-137
+State,MANIPUR,,2020,electric_two_wheeler,141
+State,Manipur,,2021,electric_two_wheeler,
+State,Manipur,,2022,electric_two_wheeler,915
+State,Manipur,,2023,electric_two_wheeler,
+State,Manipur,,2024,electric_two_wheeler,
+State,Manipur,,2025,electric_two_wheeler,2669
+State,Manipur,,2026,electric_two_wheeler,3114
+State,Manipur,,2017,electric_four_wheeler,1
+State,Manipur,,2018,electric_four_wheeler,2
+State,Manipur,,2019,electric_four_wheeler,
+State,Manipur,,2020,electric_four_wheeler,5
+State,Manipur,,2021,Electric_Four_Wheeler,9
+State,Manipur,,2022,electric_four_wheeler,29
+State ,Manipur,,2023,electric_four_wheeler,70
+State,Punjab,,2017,two_wheeler,513935
+State,Manipur,,2024,electric_four_wheeler,146
+State,Manipur,,2025,electric_four_wheeler,195
+State,Manipur,,2026,electric_four_wheeler,233
+State,Meghalaya,,2017,two_wheeler,48760
+State,Meghalaya,,2018,two wheeler,51116
+City,Karnataka,Bangalore,2022,electric_four_wheeler,2344
+State,Nagaland,,2018,four_wheeler,4220
+State,Meghalaya,,2019,two_wheeler,46114
+State,Meghalaya,,2020,two_wheeler,33566
+State,Assam,,2024,electric_four_wheeler,1401
+State,Meghalaya,,2021,TWO_WHEELER,
+State,Meghalaya,,2022,two_wheeler,40192
+State,Meghalaya,,2023,two_wheeler,44455
+State,Meghalaya,,2024,Two_Wheeler,47294
+State,meghalaya,,2025,two_wheeler,54378
+City,Maharashtra,Bombay,2020,four_wheeler,39134
+State,Meghalaya,,2026,two_wheeler,51248
+State,Meghalaya,,2017,four_wheeler,6845
+State,Meghalaya,,2018,four_wheeler,8475
+State,Meghalaya,,2019,four_wheeler,6885
+STATE,Meghalaya,,2020,four_wheeler,
+State,Madhya Pradesh,,2020,two_wheeler,737559
+State,Meghalaya,,2021,four_wheeler,5697
+state,Meghalaya,,2022,four_wheeler,7000
+State,Meghalaya,,2023,four_wheeler,6917
+State,Meghalaya,,2024,four_wheeler,8816
+State,Meghalaya,,2025,four_wheeler,8577
+State,Meghalaya,,2026,four_wheeler,8346
+State,Meghalaya,,2017,commercial_goods,1685
+State,Meghalaya,,2018,commercial_goods,1964
+State,Meghalaya,,2019,commercial_goods,1491
+state,Meghalaya,,2020,commercial_goods,980
+State,Meghalaya,,2021,commercial_goods,1217
+State,Meghalaya,,2022,Commercial_Goods,1869
+state, Meghalaya,,2023,commercial goods,1933
+State,Meghalaya,,2024,commercial_goods,1608
+State,Meghalaya,,2025,commercial_goods,1729
+State,Meghalaya,,2026,commercial_goods,1959
+State,Meghalaya,,2017,electric_two_wheeler,17
+State,Meghalaya,,2018,electric_two_wheeler,31
+State,Meghalaya,,2019,electric_two_wheeler,91
+State,Meghalaya,,2020,electric_two_wheeler,108
+State,Meghalaya,,2021,electric_two_wheeler,214
+State,Meghalaya,,2022,electric_two_wheeler,478
+State,Meghalaya,,2023,electric_two_wheeler,--
+State,Meghalaya,,2024,electric_two_wheeler ,1248
+State,Meghalaya,,2025,electric_two_wheeler,1608
+City,west bengal,Kolkata,2020,four_wheeler,
+State,Meghalaya,,2026,Electric_Two_Wheeler,2252
+State,Meghalaya,,2017,EV four wheeler,1
+State,Meghalaya ,,2018,electric_four_wheeler,2
+State,Meghalaya,,2019,electric_four_wheeler,3
+State,Meghalaya,,2020,electric_four_wheeler,5
+State,meghalaya,,2021,electric_four_wheeler,8
+State,Meghalaya,,2022,electric_four_wheeler,27
+STATE,Meghalaya,,2023,electric_four_wheeler,64
+State,Meghalaya,,2024,electric_four_wheeler,138
+State,Meghalaya,,2025,electric_four_wheeler,210
+State,Meghalaya,,2026,electric_four_wheeler,276
+State,Mizoram,,2017,two_wheeler,17020
+State,Mizoram,,2018,two_wheeler,17612
+State,Mizoram,,2019,two_wheeler,18551
+STATE,Karnataka,,2019,two_wheeler,1105434
+State,Mizoram,,2020,two_wheeler,
+State,Mizoram,,2021,two_wheeler,15768
+State,Mizoram,,2022,two_wheeler,20875
+State,Mizoram,,2023,two_wheeler,20210
+State,Mizoram,,2024,two_wheeler,23486
+State,Mizoram ,,2025,two_wheeler,21475
+State,Ladakh,,2023,two_wheeler,
+State,Mizoram,,2026,two_wheeler,23532
+State,Mizoram,,2017,four_wheeler,3475
+State,Uttar Pradesh,,2026,two_wheeler,3388302
+State,Mizoram,,2018,four_wheeler,3325
+State,Mizoram,,2019,four_wheeler,3927
+State,Mizoram,,2020,four_wheeler,2642
+State,Mizoram,,2021,four_wheeler,n/a
+State,Mizoram,,2022,four_wheeler,4139
+state,Mizoram,,2023,four_wheeler,4873
+State,Mizoram,,2024,four_wheeler,4867
+State,Mizoram,,2025,four_wheeler,5781
+State,Mizoram,,2026,Four Wheeler,5640
+State ,Mizoram,,2017,commercial_goods,656
+State,Mizoram,,2018,commercial_goods,784
+State,Mizoram,,2019,commercial_goods,707
+State,Mizoram,,2020,commercial_goods,432
+State,Mizoram,,2021,commercial_goods,491
+State,Mizoram,,2022,commercial_goods,664
+State,Mizoram,,2023,commercial_goods,726
+State,Mizoram,,2024,commercial_goods,860
+State,mizoram,,2025,commercial_goods,856
+State,Mizoram,,2026,commercial_goods,
+State,Mizoram,,2017,electric_two_wheeler,9
+State,Mizoram,,2018,electric_two_wheeler,15
+State, Mizoram,,2019,electric_two_wheeler,37
+State,Mizoram,,2020,electric_two_wheeler,46
+State,Mizoram,,2021,electric_two_wheeler,126
+State,Mizoram,,2022,electric_two_wheeler,
+State,MIZORAM,,2023,EV two wheeler,748
+State,Mizoram,,2024,electric_two_wheeler,854
+State,Mizoram,,2025,electric_two_wheeler,945
+State,Mizoram,,2026,electric_two_wheeler,1403
+State,Mizoram,,2017,electric_four_wheeler,0
+State,Mizoram,,2018,electric_four_wheeler,1
+state,Mizoram,,2019,electric_four_wheeler,2
+State,Mizoram,,2020,electric_four_wheeler,2
+State,Mizoram,,2021,electric_four_wheeler,6
+State,Mizoram,,2022,electric_four_wheeler,19
+State,Mizoram ,,2023,electric_four_wheeler,55
+state,Mizoram,,2024,electric four wheeler,90
+State,Mizoram,,2025,electric_four_wheeler,171
+State,Mizoram,,2026,electric_four_wheeler,236
+State,Nagaland,,2017,two_wheeler, 28563 
+State,Nagaland,,2018,two_wheeler,27410
+State,Nagaland,,2019,two_wheeler,25222
+State,Nagaland,,2020,TWO_WHEELER,
+State,Nagaland,,2021,two_wheeler,21672
+State,Nagaland,,2022,two_wheeler,27309
+State,Nagaland,,2023,two_wheeler,
+State,Nagaland,,2024,two_wheeler,36413
+State,Nagaland,,2025,two_wheeler,30548
+State,Nagaland,,2026,two_wheeler,32787
+State,Nagaland,,2017,four_wheeler,3703
+State,Nagaland,,2018,four_wheeler,4220
+State,Nagaland,,2019,four_wheeler,4070
+State,Nagaland,,2020,four_wheeler,2976
+State,Nagaland,,2021,four_wheeler,n/a
+State,Nagaland,,2022,four_wheeler,4462
+State, Nagaland,,2023,four_wheeler,5776
+STATE,Nagaland,,2024,four_wheeler,5754
+State,Nagaland,,2025,four_wheeler,5696
+State,Nagaland,,2026,four_wheeler ,5856
+State,nagaland,,2017,Commercial_Goods,1301
+State,Nagaland,,2018,commercial_goods,1160
+State,Nagaland,,2019,commercial_goods,1152
+State,Delhi,,2021,commercial_goods,18232
+State,Nagaland,,2020,commercial_goods,676
+State,Nagaland,,2021,Commercial_Goods,"1,064"
+State,Nagaland,,2022,commercial_goods,1260
+State,Nagaland,,2023,commercial_goods,1281
+State,Nagaland ,,2024,commercial_goods,1446
+State,Nagaland,,2025,commercial_goods,1477
+State,Nagaland,,2026,commercial_goods,1474
+State,Nagaland,,2017,electric_two_wheeler,18
+State,Mizoram ,,2025,two_wheeler,21475
+State,Nagaland,,2018,electric_two_wheeler,35
+State,Nagaland,,2019,electric_two_wheeler,70
+State,Nagaland,,2020,electric_two_wheeler,102
+State,Nagaland,,2021,electric_two_wheeler,213
+State,Nagaland,,2022,electric_two_wheeler,539
+State,Nagaland,,2023,electric_two_wheeler,1080
+State,Nagaland,,2024,Electric_Two_Wheeler,5084
+State,Nagaland,,2025,Electric_Two_Wheeler,2176
+State,Nagaland,,2026,electric_two_wheeler,
+State,Nagaland,,2017,electric_four_wheeler,1
+State,Nagaland,,2018,electric_four_wheeler, 2 
+State,Nagaland,,2019,electric four wheeler,5
+State,Nagaland,,2020,electric_four_wheeler,6
+State,Nagaland,,2021,electric_four_wheeler,11
+State,Nagaland,,2022,electric_four_wheeler,38
+State,Nagaland,,2023,electric_four_wheeler,113
+State,nagaland,,2024,electric_four_wheeler,171
+State,Nagaland,,2025,electric_four_wheeler,302
+State,Nagaland,,2026,electric_four_wheeler,352
+State,Odisha,,2017,two_wheeler,377503
+State,Odisha,,2018,two_wheeler ,378203
+State,Odisha,,2019,two_wheeler,341744
+State,Odisha,,2020,two_wheeler,324605
+State,Odisha,,2021,two_wheeler,310090
+State,Odisha,,2022,two_wheeler,403307
+State,Odisha,,2023,two_wheeler,396561
+State,Odisha,,2024,two wheeler,489593
+State,Odisha,,2025,two_wheeler,1437720
+State,Odisha,,2026,two_wheeler,440892
+State,Odisha,,2017,four_wheeler,63539
+State,Odisha,,2018,four_wheeler,76246
+STATE,Odisha,,2019,four_wheeler,68263
+State,Odisha,,2020,four_wheeler,51907
+State,Odisha,,2021,four_wheeler,72404
+State,Odisha,,2022,Four Wheeler,80856
+State,Odisha,,2023,four_wheeler,98510
+State,Odisha,,2024,four_wheeler,108124
+State,Odisha,,2025,four wheeler, 110166 
+State,Odisha,,2026,four_wheeler,107466
+State,Odisha,,2017,commercial_goods,29778
+State,Manipur,,2024,electric_two_wheeler,1880
+State,Odisha,,2018,commercial_goods,30051
+State,Odisha,,2019,commercial goods,28868
+State,Odisha,,2020,commercial_goods,20062
+State,Odisha,,2021,commercial_goods,25770
+State,Odisha,,2022,commercial_goods,33379
+STATE,Odisha,,2023,commercial_goods,40259
+State,Odisha,,2024,commercial_goods,35835
+State,Odisha,,2025,commercial_goods,39754
+State,Odisha,,2026,commercial_goods,42889
+State,Odisha,,2017,electric_two_wheeler,217
+State,Odisha,,2018,electric_two_wheeler,564
+State,Madhya Pradesh,,2018,commercial_goods,51892
+State,Odisha,,2019,electric_two_wheeler,1088
+State,Orissa,,2020,electric_two_wheeler,1516
+State,Odisha,,2021,electric_two_wheeler,3636
+State,ODISHA,,2022,electric_two_wheeler,6429
+State,Odisha,,2023,electric_two_wheeler,15622
+State,Odisha,,2024,electric_two_wheeler,20967
+State,Arunachal Pradesh,,2024,electric_two_wheeler,888
+State,Odisha,,2025,EV two wheeler,23235
+State,Odisha,,2026,electric_two_wheeler,34074
+State,Odisha,,2017,electric_four_wheeler,10
+State,Odisha,,2018,electric_four_wheeler,24
+State ,Odisha,,2019,electric_four_wheeler,51
+State,Uttar Pradesh,,2026,commercial_goods,
+State,Odisha,,2020,electric_four_wheeler,71
+State,Odisha,,2021,electric_four_wheeler,444
+State,Odisha,,2022,electric_four_wheeler,443
+State,Odisha,,2023,electric_four_wheeler,1348
+State ,Odisha,,2024,electric_four_wheeler,NA
+State,Odisha,,2025,electric_four_wheeler,2703
+State,Odisha,,2026,electric_four_wheeler,6217
+State,Puducherry,,2017,two_wheeler,29771
+State,Madhya Pradesh,,2018,electric_two_wheeler,1157
+State,Puducherry,,2018,two_wheeler ,28963
+State,Puducherry,,2019,two_wheeler,31370
+State,Puducherry,,2020,two_wheeler,22094
+State,Puducherry,,2021,two_wheeler,24972
+State ,Delhi,,2018,electric_four_wheeler,157
+State,Puducherry,,2022,two_wheeler,30054
+State,Puducherry,,2023,two_wheeler,36129
+State,Puducherry,,2024,two_wheeler,9316
+State,Puducherry,,2025,two_wheeler,35347
+State,Puducherry,,2026,two wheeler,36905
+State,Puducherry,,2017,four_wheeler,4576
+State,Puducherry,,2018,four_wheeler,4128
+State,Puducherry,,2019,Four_Wheeler,4324
+STATE,Puducherry,,2020,four_wheeler,2954
+State,Puducherry,,2021,four_wheeler,4033
+State,Puducherry,,2022,four_wheeler,4954
+State,Puducherry,,2023,four_wheeler,5943
+State,Puducherry,,2024,four_wheeler,5871
+State,Puducherry,,2025,four_wheeler,4804
+State,Puducherry,,2026,four_wheeler,6257
+State,Puducherry,,2017,commercial_goods,
+State,Puducherry,,2018,commercial_goods,1284
+State,Puducherry,,2019,commercial_goods,1108
+State,Puducherry,,2020,commercial_goods,788
+State,Puducherry,,2021,commercial_goods, 955 
+State,Puducherry,,2022,commercial_goods,1224
+State,Puducherry,,2023,commercial_goods,1433
+State,Puducherry,,2024,commercial_goods,1406
+State,Puducherry,,2025,commercial_goods,1331
+State,Puducherry ,,2026,commercial_goods,1246
+State,Puducherry,,2017,electric_two_wheeler, 20 
+State,Puducherry,,2018,electric_two_wheeler,46
+State,Puducherry,,2019,electric two wheeler,81
+State,Puducherry,,2020,EV two wheeler,139
+State,Nagaland,,2021,four_wheeler,n/a
+State,Puducherry,,2021,electric_two_wheeler,258
+State,Puducherry,,2022,electric_two_wheeler,
+State,Puducherry,,2017,four_wheeler,4576
+State,Puducherry,,2023,EV two wheeler,1292
+State,Puducherry,,2024,electric_two_wheeler,1794
+State,Puducherry,,2025,electric_two_wheeler,2319
+State,Puducherry,,2026,electric_two_wheeler ,3311
+STATE,Puducherry,,2017,electric_four_wheeler,1
+State,Puducherry,,2018,electric_four_wheeler,2
+State,Puducherry,,2019,electric_four_wheeler,4
+State,Puducherry,,2020,electric_four_wheeler,6
+State,Puducherry,,2021,electric_four_wheeler,10
+State,Puducherry,,2022,electric_four_wheeler,34
+State,Puducherry,,2023,electric_four_wheeler,96
+State,Puducherry,,2024,electric_four_wheeler,177
+State,Puducherry,,2025,electric_four_wheeler,242
+State,Puducherry,,2026,electric_four_wheeler,375
+State,Punjab,,2017,two_wheeler,
+State,Punjab,,2018,two_wheeler,586017
+State,Punjab,,2019,two_wheeler,516911
+State,Punjab,,2020,two_wheeler,387242
+State,Punjab,,2021,two_wheeler,430499
+State,punjab,,2022,two_wheeler,496642
+State,Punjab,,2023,two_wheeler,517235
+State,Punjab,,2024,two_wheeler,561139
+State,Punjab,,2025,two_wheeler,532376
+State,Punjab,,2026,two_wheeler,654284
+State,Punjab,,2017,four_wheeler, 68985 
+State,Punjab,,2018,Four_Wheeler,"76,552"
+State,Punjab,,2019,four_wheeler,73076
+State,Punjab,,2020,four_wheeler,61660
+State,Punjab,,2021,Four Wheeler,64120
+State,Punjab,,2022,four_wheeler,194758
+State,Punjab,,2023,four_wheeler,90106
+State,Punjab,,2024,Four Wheeler,111592
+State,Punjab,,2025,four_wheeler,83182
+State,Punjab,,2026,four_wheeler,98553
+STATE,Punjab,,2017,commercial_goods,22733
+State,Punjab,,2018,commercial_goods,21694
+State,Punjab,,2019,commercial_goods,17318
+State,Punjab,,2020,commercial_goods,11635
+State,Punjab,,2021,commercial_goods,15348
+State,Punjab,,2022,commercial_goods,20230
+State,Punjab,,2023,commercial_goods,24437
+State,Punjab,,2024,commercial_goods,23310
+State,Punjab,,2025,commercial_goods,22553
+State,Punjab,,2026,commercial_goods,25949
+State,Punjab,,2017,electric_two_wheeler,280
+State,Punjab,,2018,electric_two_wheeler,
+State,Punjab,,2019,electric_two_wheeler,946
+State,Punjab,,2020,electric_two_wheeler,1432
+State,Punjab ,,2021,electric two wheeler,3058
+State,Punjab ,,2022,electric_two_wheeler,30236
+State,Punjab ,,2023,electric_two_wheeler,18354
+State,Punjab,,2024,electric_two_wheeler,19994
+State,Punjab,,2025,electric_two_wheeler,20333
+State,Punjab,,2026,electric_two_wheeler,32800
+State,Punjab,,2017,electric_four_wheeler,13
+State,Punjab,,2018,electric_four_wheeler,24
+State,Punjab,,2019,electric_four_wheeler,61
+State,Punjab,,2020,electric_four_wheeler,69
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,commercial_goods,1176
+State,Punjab,,2021,electric_four_wheeler,163
+State,Punjab,,2022,electric_four_wheeler,493
+State ,Punjab,,2023,electric_four_wheeler,1243
+State,Punjab ,,2024,electric_four_wheeler,2184
+State,Punjab,,2025,electric_four_wheeler,3766
+State,Punjab,,2026,electric_four_wheeler,4898
+State,Rajasthan,,2017,two_wheeler,1177037
+State,Rajasthan,,2018,two_wheeler,1205656
+State,Rajasthan,,2019,two_wheeler,1100042
+State,Rajasthan,,2020,two_wheeler,993595
+State,Rajasthan,,2021,two_wheeler,1080280
+State,Rajasthan,,2022,two_wheeler,1129182
+State,Rajasthan,,2023,two_wheeler,1273631
+State,Rajasthan,,2024,two_wheeler,1328907
+State,Rajasthan,,2025,two_wheeler,1304185
+State,Puducherry,,2017,electric_two_wheeler, 20 
+State,rajasthan,,2026,two_wheeler,1447183
+State,Rajasthan,,2017,four_wheeler,128523
+State,Rajasthan,,2018,four_wheeler,134368
+State,Rajasthan,,2019,four_wheeler,118225
+State,Rajasthan,,2020,four_wheeler,95640
+State,Rajasthan,,2021,four_wheeler,128454
+State,Rajasthan,,2022,four_wheeler,146656
+State,Rajasthan,,2023,four wheeler,205001
+State,Rajasthan,,2024,four_wheeler,
+state,Rajasthan,,2025,four_wheeler,201592
+State,Puducherry,,2018,commercial_goods,1284
+State,Rajasthan,,2026,four_wheeler,201914
+State,Rajasthan,,2017,commercial_goods,
+State,Rajasthan,,2018,commercial_goods,51074
+State,Rajasthan,,2019,commercial_goods,40676
+STATE,Rajasthan,,2020,commercial_goods,29485
+State,Punjab,,2017,two_wheeler,513935
+State, Rajasthan,,2021,commercial_goods,41975
+State,Rajasthan,,2022,commercial_goods,51248
+State,Rajasthan,,2023,commercial_goods,57441
+State,Rajasthan,,2024,Commercial_Goods,65023
+State,Rajasthan,,2025,commercial_goods,"62,907"
+State,Rajasthan,,2026,commercial_goods,67662
+State,Rajasthan,,2017,electric_two_wheeler,704
+State,Rajasthan,,2018,electric_two_wheeler,1384
+State,Rajasthan,,2019,electric_two_wheeler,3864
+state,Rajasthan,,2020,electric_two_wheeler,
+State ,Rajasthan,,2021,electric_two_wheeler,8765
+State,Rajasthan,,2022,electric_two_wheeler,22570
+State,Rajasthan,,2023,electric_two_wheeler,11222
+State,Rajasthan,,2024,electric_two_wheeler,57929
+State,Rajasthan,,2025,electric_two_wheeler,69456
+State,Rajasthan,,2026,electric_two_wheeler,86201
+State,Rajasthan,,2017,electric_four_wheeler,39
+state,Andaman & Nicobar Islands,,2018,four_wheeler,920
+State,Rajasthan,,2018,electric_four_wheeler,73
+state,Rajasthan,,2019,electric_four_wheeler,177
+State,Rajasthan,,2020,electric_four_wheeler,234
+State,Rajasthan,,2021,EV four wheeler,473
+State,Rajasthan,,2022,electric_four_wheeler,1432
+State,Rajasthan,,2023,electric_four_wheeler,3744
+State,Rajasthan,,2024,electric_four_wheeler,"7,563"
+State,Rajasthan,,2025,electric_four_wheeler,12360
+State,Rajasthan,,2026,electric_four_wheeler,64296
+State,sikkim,,2017,two_wheeler,10514
+State,Sikkim,,2018,two_wheeler,10185
+State,Sikkim,,2019,two_wheeler,10432
+State, Sikkim,,2020,two_wheeler,7388
+State,Sikkim,,2021,two_wheeler,7641
+state,Sikkim,,2022,two_wheeler,9937
+State,Sikkim,,2023,two_wheeler,11259
+State ,Sikkim,,2024,two_wheeler, 11793 
+State,Sikkim,,2025,two_wheeler,12258
+State,Sikkim,,2026,two_wheeler,
+State,Sikkim,,2017,four_wheeler,4440
+State,Sikkim,,2018,four_wheeler,5121
+State,Sikkim,,2019,four_wheeler,4843
+State,Sikkim,,2020,four_wheeler,3288
+State,Sikkim,,2021,four_wheeler,4604
+State,Sikkim,,2022,four_wheeler,5172
+State,Mizoram,,2017,four_wheeler,3475
+State,Sikkim,,2023,four_wheeler,6146
+State,Sikkim ,,2024,four_wheeler,7560
+State,Kerala,,2026,four_wheeler,160426
+State,Madhya Pradesh,,2022,electric_two_wheeler,
+State,Sikkim,,2025,four wheeler,7575
+State,Sikkim,,2026,four_wheeler,7506
+State,Sikkim,,2017,commercial_goods,849
+State,sikkim,,2018,commercial_goods,925
+State,Sikkim,,2019,commercial_goods,693
+State,Tamil Nadu,,2024,electric_four_wheeler,
+State,Sikkim,,2020,commercial_goods,484
+State,Sikkim,,2021,commercial_goods,681
+State,Sikkim,,2022,commercial goods,853
+State,Sikkim,,2023,commercial_goods,1010
+State,Sikkim,,2024,commercial_goods, 1130 
+State,Sikkim,,2025,commercial_goods,
+State,Sikkim,,2026,commercial_goods,1089
+State,Sikkim,,2017,electric_two_wheeler,9
+State,Sikkim,,2018,electric_two_wheeler,16
+State,Chandigarh,,2017,four_wheeler,8422
+State,Sikkim,,2019,electric_two_wheeler,34
+State,Sikkim,,2020,electric_two_wheeler, 52 
+State,Sikkim,,2021,electric_two_wheeler,N/A
+State,Sikkim,,2022,electric_two_wheeler,202
+State,Assam,,2020,electric_two_wheeler,
+State,Sikkim,,2023,electric_two_wheeler,518
+State,Sikkim,,2024,electric_two_wheeler,705
+State,Sikkim,,2025,electric_two_wheeler,845
+State,Sikkim,,2026,electric_two_wheeler,1352
+State,Sikkim,,2017,electric_four_wheeler ,2
+State,Tripura,,2017,electric_two_wheeler,49
+State,Sikkim,,2018,electric_four_wheeler,3
+State,Sikkim,,2019,electric_four_wheeler,
+State,Sikkim,,2020,electric_four_wheeler,9
+State, Sikkim,,2021,electric_four_wheeler,16
+State,Assam,,2021,electric_four_wheeler,85
+State,Sikkim,,2022,EV four wheeler,57
+State, Sikkim,,2023,EV four wheeler,146
+State,Sikkim,,2024,electric_four_wheeler,295
+State,Sikkim,,2025,electric_four_wheeler,519
+State,Sikkim,,2026,electric_four_wheeler,622
+State,Assam ,,2026,commercial_goods,-
+State,Tamil Nadu,,2017,two_wheeler,1713025
+State,Tamil Nadu,,2018,two_wheeler,1656564
+State,Tamil Nadu,,2019,two_wheeler,1964536
+State,Tamil Nadu,,2020,two_wheeler,1448188
+State,tamil nadu,,2021,two_wheeler,1610026
+State,Tamil Nadu,,2022,two_wheeler,1608419
+State,Tamil Nadu,,2023,two_wheeler,2220929
+State,Tamil Nadu,,2024,two_wheeler,2029528
+state,Tamil Nadu,,2025,two_wheeler,2255448
+State,Assam,,2018,commercial_goods,"26,385"
+State,Tamil Nadu,,2026,two_wheeler,
+State,Tamil Nadu,,2017,four_wheeler,294807
+State,Tamil Nadu,,2018,four_wheeler,308738
+State,Tamil Nadu,,2019,four_wheeler,313536
+State,Tamil Nadu,,2020,four_wheeler,274357
+State,Tamil Nadu,,2021,four_wheeler,280272
+State,Tamil Nadu,,2022,four_wheeler,400284
+State,Tamil Nadu,,2023,four_wheeler,447980
+State,Tamil Nadu,,2024,four_wheeler,457331
+State,Tamil Nadu,,2025,four_wheeler,435480
+State,Tamil Nadu,,2026,four_wheeler,517307
+City,Maharashtra,Bombay,2017,electric four wheeler,51
+State,Puducherry,,2018,four wheeler,4266
+State,Tamil Nadu,,2017,commercial_goods,78441
+State,Tamil Nadu,,2018,commercial_goods ,104115
+State,Manipur,,2024,four_wheeler,7591
+State,Tamil Nadu,,2019,commercial goods,88039
+State,Tamil Nadu,,2020,commercial_goods,44040
+State,Tamil Nadu,,2021,commercial_goods,66418
+State,Tamil Nadu,,2022,commercial_goods,92458
+State,Tamil Nadu,,2023,commercial_goods,98679
+State,Goa,,2019,commercial_goods,2120
+State,Tamil Nadu,,2024,commercial_goods,113404
+State,Tamil Nadu,,2025,commercial_goods,26745
+State,Tamil Nadu,,2026,commercial_goods,"1,06,764"
+State,TAMIL NADU,,2017,electric_two_wheeler,1341
+State,Tamil Nadu,,2018,electric_two_wheeler,2892
+State,Tamil Nadu,,2019,electric_two_wheeler,5152
+State,Tamil Nadu,,2020,electric_two_wheeler,9989
+State,Tamil Nadu,,2021,electric_two_wheeler,17624
+State,Tamil Nadu,,2022,electric_two_wheeler ,48285
+State,Tamil Nadu,,2023,electric_two_wheeler,88826
+State,Tamil Nadu,,2024,electric_two_wheeler,89570
+State,Tamil Nadu,,2025,electric_two_wheeler,114368
+State,Tamil Nadu,,2026,electric_two_wheeler,181338
+State,Tamil Nadu,,2017,electric_four_wheeler,74
+State,Odisha,,2021,commercial_goods,25770
+STATE,Tamil Nadu,,2018,electric_four_wheeler,
+State,Tamil Nadu,,2019,electric_four_wheeler,184
+State,Tamil Nadu,,2020,electric_four_wheeler,248
+State,Tamil Nadu,,2021,electric_four_wheeler, 907 
+State,Tamil Nadu,,2022,electric_four_wheeler,2646
+State,Tamil Nadu,,2023,electric_four_wheeler,7181
+State,Ladakh,,2019,Commercial_Goods,170
+State,Tamil Nadu,,2024,electric_four_wheeler,
+State,Tamil Nadu,,2025,electric_four_wheeler,18287
+State,Tamil Nadu,,2026,electric_four_wheeler,29788
+State,Telangana,,2017,two_wheeler,346975
+State ,Telangana,,2018,two_wheeler,363599
+State,Telangana,,2019,two_wheeler,362204
+State,telangana,,2020,TWO_WHEELER,300201
+State, Telangana,,2021,two_wheeler,324022
+State,Telangana,,2022,two_wheeler ,392975
+State,Telangana,,2023,two_wheeler,384069
+State,Telangana,,2024,two_wheeler,383599
+State,Telangana,,2025,two_wheeler,501892
+City,Karnataka,Bengaluru,2026,electric_two_wheeler,128539
+State,Telangana,,2026,two_wheeler,439112
+State,Telangana,,2017,four_wheeler,126689
+State,Telangana,,2018,four_wheeler,137908
+State,Telangana,,2019,four_wheeler,130776
+State,Telangana,,2020,four_wheeler,97170
+State,Telangana ,,2021,four_wheeler,123136
+State,Telangana,,2022,four_wheeler,157296
+State,Telangana,,2023,four_wheeler,181793
+State,Telangana,,2024,four_wheeler,160656
+State,Telangana ,,2025,four_wheeler,221022
+State,Telangana,,2026,four_wheeler,202631
+State,Telangana,,2017,commercial_goods,27957
+State,Telangana,,2018,commercial_goods,26869
+State,Chhattisgarh,,2022,electric_two_wheeler,6134
+State,Telangana,,2019,commercial_goods,26069
+State,Telangana,,2020,commercial_goods,16383
+State,Telangana,,2021,commercial_goods,24981
+State,Telangana,,2022,commercial_goods,27730
+State,Telangana,,2023,commercial_goods,34005
+State,Telangana,,2024,commercial_goods,32468
+State,Telangana,,2025,commercial_goods,34086
+State,Telangana,,2026,commercial_goods ,
+State,Telangana,,2017,electric_two_wheeler,591
+State,Telangana,,2018,electric_two_wheeler,799
+State,Telangana,,2019,electric_two_wheeler,
+State,Telangana,,2020,electric_two_wheeler,2458
+State,Telangana,,2021,electric_two_wheeler,5387
+State,Telangana,,2022,electric_two_wheeler,13712
+City,West Bengal,Kolkata,2018,electric_four_wheeler,4
+state,Telangana,,2023,electric two wheeler,26760
+STATE,Telangana,,2024,electric_two_wheeler,38738
+State,Telangana,,2025,electric_two_wheeler,42787
+State,Telangana,,2026,electric_two_wheeler,61223
+State,Telangana,,2017,electric_four_wheeler,47
+State,Telangana,,2018,electric_four_wheeler,83
+State,Telangana,,2019,electric_four_wheeler,
+State,Telangana,,2020,electric_four_wheeler,217
+State,Telangana,,2021,Electric_Four_Wheeler,402
+State,Telangana,,2022,EV four wheeler,1389
+State,Telangana,,2023,electric_four_wheeler,4253
+State,Telangana,,2024,electric four wheeler,9091
+State,Telangana,,2025,electric_four_wheeler,14390
+State,Telangana,,2026,electric_four_wheeler,20128
+State,Tripura,,2017,two_wheeler,53893
+State,Tripura,,2018,two_wheeler,59481
+State, Tripura,,2019,TWO_WHEELER,55966
+State,Punjab,,2026,commercial_goods,25949
+State,Tripura,,2020,two_wheeler,44276
+State,Jharkhand,,2023,electric_four_wheeler, 730 
+State,Tripura,,2021,two_wheeler,57941
+State,Tripura,,2022,two_wheeler,49850
+State,Ladakh,,2023,four_wheeler,787
+State,Tripura,,2023,two_wheeler,59791
+State,Tripura,,2024,two_wheeler,69544
+state,TRIPURA,,2025,two_wheeler, 59817 
+State,Tripura,,2026,two_wheeler,65856
+State,Tripura,,2017,four_wheeler,5710
+State,Kerala,,2023,two_wheeler,809816
+State,Tripura,,2018,four_wheeler,6150
+State,Tripura,,2019,four_wheeler,5247
+State,Tripura,,2020,four_wheeler,4485
+State,Tripura,,2021,four_wheeler,5539
+State,Tripura,,2022,four_wheeler,7038
+State,Tripura,,2023,four_wheeler,7092
+State,Tripura,,2024,four_wheeler,7831
+State,Tripura,,2025,four_wheeler,18620
+State,Tripura,,2026,Four Wheeler,8044
+State,Tripura,,2017,commercial_goods,
+State,Jharkhand,,2017,four_wheeler,69614
+State,Tripura,,2018,commercial_goods,2585
+State,Tripura,,2019,commercial_goods,2149
+State,Tripura ,,2020,commercial_goods, 1469 
+State,Tripura,,2021,commercial_goods,null
+State,Tripura,,2022,commercial goods,2225
+State,Tripura,,2023,commercial_goods,2489
+State,Bihar,,2017,four_wheeler,105314
+State,Karnataka,,2026,four_wheeler,355154
+State,Tripura,,2024,commercial_goods,2700
+State,Tripura,,2025,commercial_goods,3075
+State,Tripura,,2026,commercial_goods,3133
+State,Tripura,,2017,electric_two_wheeler,49
+State,Tripura,,2018,electric_two_wheeler,80
+State,Tripura,,2019,electric_two_wheeler,N/A
+State,Tripura,,2020,electric_two_wheeler,284
+State,Tripura,,2021,electric_two_wheeler,503
+State,Tripura,,2022,electric_two_wheeler,1375
+State,Tripura,,2023,electric_two_wheeler,2978
+State,Tripura,,2024,electric_two_wheeler,3475
+State ,Tripura,,2025,electric_two_wheeler,4716
+State,Tripura,,2026,electric_two_wheeler,6984
+State,Tripura,,2017,electric_four_wheeler,-1
+State,Tripura,,2018,electric four wheeler,3
+State,Tripura,,2019,electric_four_wheeler,NA
+state,Tripura,,2020,electric_four_wheeler,5
+State,Tripura,,2021,electric_four_wheeler,11
+State,Tripura,,2022,electric_four_wheeler,41
+State,tripura,,2023,electric_four_wheeler,97
+State,Tripura,,2024,electric_four_wheeler,--
+State,Tripura,,2025,electric_four_wheeler,null
+State,Tripura ,,2026,electric_four_wheeler,509
+State,Uttar Pradesh,,2017,two_wheeler,2779127
+STATE,Uttar Pradesh,,2018,two_wheeler,2770298
+State,Uttar Pradesh,,2019,two_wheeler,2395757
+State,Uttar Pradesh,,2020,two_wheeler,
+State,Assam,,2024,electric_two_wheeler,16803
+State,Uttar Pradesh,,2021,two_wheeler,2473934
+State,Uttar Pradesh,,2022,two_wheeler,2821348
+State,Uttar Pradesh,,2023,two_wheeler,3515912
+State,Uttar Pradesh,,2024,two_wheeler,3511519
+State,Uttar Pradesh,,2025,two_wheeler,3546718
+State,Uttar Pradesh,,2019,four_wheeler,226442
+State,Uttar Pradesh,,2026,two_wheeler,3282317
+State,Uttar Pradesh,,2017,four_wheeler,
+State,Uttar Pradesh,,2018,four_wheeler,250236
+State,Uttar Pradesh,,2019,four_wheeler,226442
+State,Kerala,,2020,electric_four_wheeler,226
+State,Uttar Pradesh,,2020,four_wheeler,185220
+State,Uttar Pradesh,,2021,four_wheeler,227230
+State,Uttar Pradesh,,2022,four_wheeler,
+State,Chhattisgarh,,2023,electric_four_wheeler,975
+State,Uttar Pradesh,,2023,four_wheeler,353741
+State,Uttar Pradesh,,2024,four_wheeler,344936
+State,Uttar Pradesh,,2025,four_wheeler,313222
+State,uttar pradesh,,2026,four_wheeler,371034
+State,Uttar Pradesh,,2017,commercial_goods,122182
+State,Uttar Pradesh,,2018,commercial_goods,142150
+State,Uttar Pradesh,,2019,commercial_goods,118830
+State, Uttar Pradesh,,2020,commercial_goods,81085
+State,Uttar Pradesh,,2021,commercial_goods,102009
+State,Uttar Pradesh,,2022,commercial_goods,117796
+State,Uttar Pradesh,,2023,commercial_goods,131173
+State,Uttar Pradesh,,2024,commercial_goods,164981
+State,Uttar Pradesh,,2025,commercial_goods,"1,72,700"
+State,Uttar Pradesh,,2026,commercial_goods,
+State,Uttar Pradesh,,2017,electric_two_wheeler,2209
+State,Uttar Pradesh,,2018,electric_two_wheeler,4172
+State,Uttar Pradesh,,2019,electric_two_wheeler,8204
+State,Dadra & Nagar Haveli and Daman & Diu,,2022,two_wheeler,26786
+State,Uttar Pradesh,,2020,electric_two_wheeler,10108
+State,Uttar Pradesh,,2021,electric_two_wheeler,27516
+State,Uttar Pradesh,,2022,electric_two_wheeler,62921
+State,Uttar Pradesh,,2023,electric_two_wheeler,113637
+State,Uttar Pradesh,,2024,electric_two_wheeler,142913
+State,Uttar Pradesh,,2025,electric_two_wheeler,207054
+State,Uttar Pradesh,,2026,electric_two_wheeler,210924
+State,Haryana,,2020,two_wheeler,384524
+State,Uttar Pradesh,,2017,electric_four_wheeler,52
+State,Uttar Pradesh,,2018,electric four wheeler,84
+State,Uttar Pradesh,,2019,electric_four_wheeler,201
+State ,Uttar Pradesh,,2020,electric_four_wheeler,268
+State,Uttar Pradesh,,2021,electric_four_wheeler,547
+State,Uttar Pradesh,,2022,electric_four_wheeler,1858
+State,Andaman & Nicobar Islands,,2019,electric_two_wheeler,8
+State,Uttar Pradesh,,2023,Electric_Four_Wheeler,4955
+State,Uttar Pradesh,,2024,electric_four_wheeler,12095
+State,Uttar Pradesh,,2025,electric_four_wheeler,18181
+state,Uttar Pradesh,,2026,electric_four_wheeler,"23,451"
+State,Uttaranchal,,2017,two_wheeler,190979
+State ,Uttaranchal,,2018,two_wheeler,212305
+State,Uttarakhand,,2019,two_wheeler,628929
+State,Chandigarh,,2022,electric_two_wheeler,974
+State,Uttarakhand,,2020,TWO_WHEELER,143641
+State,Uttarakhand,,2021,two_wheeler ,169376
+State,Uttarakhand,,2022,two_wheeler,166203
+State,Uttarakhand,,2023,two_wheeler,223654
+State,Odisha,,2020,four_wheeler,51907
+State,Uttarakhand,,2024,two_wheeler,250135
+State,Uttarakhand,,2025,two_wheeler,
+state,Uttarakhand,,2026,two_wheeler,200916
+City,Tamil Nadu,Chennai,2021,two_wheeler,360774
+State,Uttarakhand,,2017,four_wheeler,24142
+State,Uttarakhand,,2018,four_wheeler,22902
+State,Bihar,,2023,electric_two_wheeler,35005
+State,Uttarakhand,,2019,four_wheeler,21835
+State,Uttarakhand,,2020,four_wheeler,17869
+State,Uttarakhand,,2021,four_wheeler,21411
+State,Uttarakhand,,2022,four_wheeler,
+State,Uttarakhand,,2023,four_wheeler,28974
+State,Uttaranchal,,2024,four_wheeler,31314
+State,Uttarakhand,,2025,four_wheeler,30896
+State,UTTARAKHAND,,2026,four_wheeler,30584
+State,Uttarakhand ,,2017,commercial_goods,10544
+State,Uttarakhand,,2018,commercial_goods,
+State,Uttarakhand,,2019,commercial_goods,10721
+State,Uttarakhand,,2020,commercial_goods,6148
+State,Uttarakhand,,2021,commercial_goods,9513
+State,Uttarakhand,,2022,commercial_goods,9189
+State,Uttarakhand,,2023,commercial_goods ,12210
+State,Uttarakhand,,2024,commercial goods,12483
+State,Uttarakhand,,2025,commercial_goods,13636
+State,Uttarakhand,,2026,commercial_goods,14663
+State,Uttarakhand,,2017,electric_two_wheeler,98
+State,Uttarakhand,,2018,electric_two_wheeler,156
+State,Uttarakhand,,2019,electric_two_wheeler,357
+State,Uttarakhand,,2020,electric_two_wheeler,527
+State,Uttarakhand,,2021,electric_two_wheeler,
+State,Uttarakhand,,2022,electric_two_wheeler,3273
+State,Uttarakhand,,2023,electric_two_wheeler,4475
+State,Uttarakhand,,2024,electric_two_wheeler,7132
+State,Odisha,,2026,electric_two_wheeler,34074
+State,Tamil Nadu,,2020,electric_two_wheeler,9989
+State,Uttarakhand,,2025,electric_two_wheeler,9156
+State,Uttarakhand,,2026,electric_two_wheeler,
+State,Uttarakhand,,2017,electric_four_wheeler,5
+State,Himachal Pradesh,,2025,two_wheeler,91476
+State,Uttarakhand,,2018,electric_four_wheeler,12
+State,Uttarakhand ,,2019,Electric_Four_Wheeler,18
+State,Uttarakhand,,2020,electric_four_wheeler,33
+State,Uttarakhand,,2021,electric_four_wheeler,60
+State,Uttarakhand,,2022,electric_four_wheeler,204
+State,Uttarakhand,,2023,electric_four_wheeler,596
+State,Uttarakhand,,2024,electric_four_wheeler,1183
+State,Uttarakhand,,2025,electric_four_wheeler,1578
+STATE,Uttarakhand,,2026,electric_four_wheeler,2581
+State,West Bengal,,2017,two_wheeler,1220490
+State,West Bengal,,2018,two_wheeler,1164866
+State,West Bengal,,2019,two_wheeler,1192740
+State,West Bengal,,2020,two_wheeler,916084
+State,WEST BENGAL,,2021,two_wheeler,965797
+State,West Bengal,,2022,two_wheeler,1168731
+State,West Bengal,,2023,two_wheeler,1273924
+State,West Bengal,,2024,two_wheeler,1197892
+STATE,West Bengal,,2025,two_wheeler,1242958
+State,West Bengal,,2026,two_wheeler,1454485
+State,West Bengal,,2017,four_wheeler,539961
+State,West Bengal,,2018,four_wheeler,"1,99,764"
+State,West Bengal,,2019,four_wheeler,195284
+State,West Bengal,,2020,four_wheeler,
+State,West Bengal,,2021,four_wheeler,148076
+State,West Bengal,,2022,four_wheeler,230057
+State,WEST BENGAL,,2023,four_wheeler,243238
+State,West Bengal,,2024,four_wheeler,244293
+State,West Bengal,,2025,four_wheeler,242092
+State,West Bengal,,2026,four_wheeler,252149
+State,West Bengal,,2017,commercial_goods,57442
+State,West Bengal,,2018,commercial_goods,
+State,West Bengal,,2019,commercial_goods,58584
+State,West Bengal,,2020,commercial_goods,40842
+State,West Bengal,,2021,commercial_goods,46866
+State,Himachal Pradesh,,2022,electric_two_wheeler,2137
+State,Manipur,,2022,electric_four_wheeler,29
+State,W. Bengal,,2022,commercial_goods,56605
+State,West Bengal,,2023,commercial_goods,67383
+State,Arunachal Pradesh,,2021,commercial_goods,
+State,West Bengal,,2024,commercial_goods,61258
+State,West Bengal,,2025,commercial_goods,75878
+State,West Bengal,,2026,commercial_goods,76932
+State,West Bengal,,2017,electric_two_wheeler,685
+State,West Bengal,,2018,electric_two_wheeler,1051
+State,West Bengal,,2019,electric_two_wheeler,2757
+City,West Bengal,Calcutta,2021,four_wheeler,29113
+State,West Bengal,,2020,EV two wheeler,4222
+State,West Bengal,,2021,electric_two_wheeler,10284
+State,West Bengal,,2022,electric_two_wheeler,21152
+State,West Bengal,,2023,electric_two_wheeler,45554
+State,West Bengal,,2024,electric_two_wheeler,41276
+STATE,West Bengal,,2025,electric_two_wheeler,66175
+State,West Bengal,,2026,electric_two_wheeler,"75,177"
+State,West Bengal,,2017,electric_four_wheeler,17
+state,West Bengal,,2018,electric_four_wheeler,38
+State,West Bengal,,2019,electric_four_wheeler,78
+State,West Bengal,,2020,electric_four_wheeler,112
+State,West Bengal,,2021,electric_four_wheeler,306
+State,West Bengal,,2022,electric_four_wheeler,750
+State,West Bengal,,2023,electric_four_wheeler,1700
+State,West Bengal,,2024,electric_four_wheeler,4634
+State,West Bengal,,2025,electric_four_wheeler,6620
+State,West Bengal,,2026,electric_four_wheeler,8002
+City,Delhi,DELHI,2017,two_wheeler,266185
+City,Delhi,New Delhi,2018,two_wheeler,252783
+City,Delhi,delhi,2019,two wheeler,273552
+City,Delhi,New Delhi,2020,two_wheeler,193557
+City,Delhi,DELHI,2021,two_wheeler,220983
+City,Delhi,Delhi,2022,two_wheeler,249538
+City,Delhi,New Delhi,2023,two_wheeler,280385
+City,Delhi,delhi,2024,two_wheeler,295392
+City,Delhi,DELHI,2025,two wheeler,298139
+City,Delhi,DELHI,2026,two_wheeler,357809
+City,Delhi,delhi,2017,four_wheeler,67375
+City,Delhi,New Delhi,2018,four_wheeler,74843
+City,Delhi,DELHI,2019,four_wheeler,71126
+City,Delhi,DELHI,2020,four_wheeler,54588
+City,DELHI,Delhi,2021,four_wheeler,60509
+State,Karnataka,,2025,two_wheeler,1262552
+City,Delhi,New Delhi,2022,four_wheeler,86203
+State,Jammu & Kashmir,,2020,commercial_goods,3616
+City,Delhi,DELHI,2023,four_wheeler,99196
+City,Delhi,delhi,2024,four_wheeler,96432
+City,Delhi,delhi,2025,four_wheeler,109716
+City,Delhi ,Delhi,2026,four_wheeler,110979
+City,Delhi,Delhi,2017,commercial_goods,16861
+City,Delhi ,delhi,2018,commercial_goods,21420
+City,Delhi,Delhi,2019,commercial_goods,20031
+City,Delhi,Delhi,2020,commercial_goods,12371
+City,Delhi,delhi,2021,commercial_goods,
+City,Delhi,New Delhi,2022,commercial_goods,4371
+City,Delhi,DELHI,2023,commercial_goods,21547
+City,Delhi,New Delhi,2024,commercial_goods,28535
+City,Delhi,delhi,2025,commercial_goods,24501
+CITY,Delhi,Delhi,2026,commercial_goods,28610
+City,Maharashtra,mumbai,2021,commercial_goods,15085
+City,Delhi,delhi,2017,electric_two_wheeler,630
+City,Delhi,New Delhi,2018,electric_two_wheeler,1474
+State,MAHARASHTRA,,2026,two_wheeler,1915555
+City,Delhi,Delhi,2019,electric_two_wheeler,2468
+City,Delhi,Delhi,2020,electric_two_wheeler,4663
+City,Delhi,delhi,2021,electric_two_wheeler,10409
+City,New Delhi,Delhi,2022,electric_two_wheeler,21995
+City,Delhi,delhi,2023,electric_two_wheeler,40026
+City,Delhi,New Delhi,2024,electric_two_wheeler,57307
+City,Delhi,DELHI,2025,electric_two_wheeler,
+State,Andaman & Nicobar Islands,,2022,electric_two_wheeler,15
+City,Delhi,New Delhi,2026,electric_two_wheeler,96835
+City,Delhi,DELHI,2017,electric_four_wheeler,78
+City,Delhi,Delhi,2018,electric_four_wheeler,150
+City,Delhi,delhi,2019,electric_four_wheeler,247
+State,Tripura,,2022,electric_four_wheeler,41
+City,New Delhi,DELHI,2020,electric_four_wheeler,365
+City,Delhi,New Delhi,2021,electric_four_wheeler,671
+City,Delhi,DELHI,2022,electric_four_wheeler,2279
+City,Delhi,New Delhi,2023,electric_four_wheeler,7671
+City,Delhi,Delhi,2024,electric_four_wheeler,10520
+City,Delhi,Delhi,2025,electric_four_wheeler,16821
+CITY,DELHI,DELHI,2026,electric_four_wheeler,28127
+City,Maharashtra,Bombay,2017,two_wheeler,180937
+City,Maharashtra,mumbai,2018,two_wheeler,215744
+City,Maharashtra,Mumbai,2019,two_wheeler,190999
+City,Maharashtra,Mumbai,2020,Two_Wheeler,
+City,Maharashtra,mumbai,2021,two_wheeler,197864
+City,Maharashtra,mumbai,2022,two wheeler,174833
+City,Maharashtra,Bombay,2023,two_wheeler,"2,11,679"
+City,Maharashtra,Mumbai,2024,two_wheeler,
+City,Maharashtra,MUMBAI,2025,two_wheeler,239214
+City,Maharashtra,Bombay,2026,two_wheeler,269545
+City,Maharashtra,Mumbai,2017,four_wheeler,
+City,Maharashtra,Bombay,2018,four_wheeler,54912
+City,Maharashtra,Bombay,2019,four_wheeler,51589
+City,Maharashtra,Bombay,2020,four_wheeler,39134
+City,Maharashtra,MUMBAI,2021,four_wheeler,43334
+City,Maharashtra,mumbai,2022,four_wheeler,64885
+City,Maharashtra,mumbai,2023,four_wheeler,"70,757"
+City,Maharashtra,Mumbai,2024,four_wheeler,71044
+City,Maharashtra,Bombay,2025,four_wheeler,72616
+State,Andaman & Nicobar Islands,,2019,electric_two_wheeler,8
+City,maharashtra,MUMBAI,2026,four_wheeler,
+City,Maharashtra,Mumbai,2017,commercial_goods,19542
+City,Maharashtra,Mumbai,2018,commercial_goods,21711
+City,Maharashtra,MUMBAI,2019,commercial_goods,17968
+City,Maharashtra,mumbai,2020,Commercial_Goods,9696
+State,Lakshadweep,,2018,electric_four_wheeler,
+City,Maharashtra,mumbai,2021,commercial_goods,15085
+City,Maharashtra,Mumbai,2022,commercial_goods,22061
+City,Maharashtra,MUMBAI,2023,commercial_goods,21973
+City,Maharashtra,Mumbai,2024,commercial_goods,25769
+City,Maharashtra,Mumbai,2025,commercial_goods ,27135
+City,Maharashtra,Mumbai,2026,commercial_goods,27764
+City,Maharashtra,mumbai,2017,electric_two_wheeler,565
+City,Maharashtra,MUMBAI,2018,electric_two_wheeler,1091
+City,Maharashtra ,Mumbai,2019,electric_two_wheeler,2458
+City,Maharashtra,Mumbai,2020,electric_two_wheeler ,2594
+City,Maharashtra,Mumbai,2021,electric_two_wheeler,9004
+City,Maharashtra,mumbai,2022,electric_two_wheeler,16816
+City,Maharashtra,Mumbai,2023,electric_two_wheeler,32949
+City,Maharashtra,Mumbai,2024,electric_two_wheeler,51211
+City,maharashtra,Bombay,2025,electric_two_wheeler,49538
+City,Maharashtra,MUMBAI,2026,electric_two_wheeler,67661
+City,Maharashtra,Bombay,2017,electric four wheeler,51
+City,Maharashtra,MUMBAI,2018,electric_four_wheeler ,119
+City,Maharashtra,Mumbai,2019,electric_four_wheeler,183
+City,Maharashtra,Bombay,2020,Electric_Four_Wheeler,223
+City,Maharashtra,mumbai,2021,electric_four_wheeler,639
+City,Maharashtra,MUMBAI,2022,electric_four_wheeler,2796
+City,Maharashtra,mumbai,2023,electric_four_wheeler,4873
+City,Maharashtra,Mumbai,2024,electric_four_wheeler,
+City,Maharashtra,MUMBAI,2025,electric_four_wheeler,14059
+State,Assam,,2022,electric_four_wheeler,288
+City,Maharashtra,MUMBAI,2026,electric_four_wheeler,18674
+State,Chandigarh,,2024,electric_four_wheeler,279
+City,tamil nadu,Chennai,2017,two_wheeler,376910
+City,Tamil Nadu,Madras,2018,two_wheeler,339980
+City,Tamil Nadu,chennai,2019,two_wheeler,474017
+City,Tamil Nadu,Chennai,2020,two_wheeler,320976
+City,Tamil Nadu,Chennai,2021,two_wheeler,360774
+State,Odisha,,2017,four_wheeler,63539
+City,Tamil Nadu,Madras,2022,two_wheeler,387069
+State,Manipur,,2020,electric_four_wheeler,5
+City,Tamil Nadu,Madras,2023,two_wheeler,517960
+City,Tamil Nadu,chennai,2024,two_wheeler,437673
+City,Tamil Nadu,chennai,2025,two_wheeler,494558
+City,Tamil Nadu,Chennai,2026,two_wheeler,566055
+City,Tamil Nadu,Madras,2017,four_wheeler,-
+City,Maharashtra,Mumbai,2024,commercial_goods,25769
+City,Tamil Nadu,Madras,2018,four_wheeler,66549
+City,Tamil Nadu,Chennai,2019,Four_Wheeler,75650
+City,Tamil Nadu,Chennai,2020,four wheeler,61763
+City,Tamil Nadu,chennai,2021,four_wheeler,73778
+City,Tamil Nadu,Madras,2022,four_wheeler,
+City,Tamil Nadu,chennai,2023,four_wheeler,105230
+City,Tamil Nadu,chennai,2024,four_wheeler,not available
+City,Tamil Nadu,Chennai,2025,Four Wheeler,97986
+City,Tamil Nadu,chennai,2026,four_wheeler,121798
+City,Tamil Nadu,Madras,2017,commercial_goods,16645
+City,Tamil Nadu,Chennai,2018,commercial_goods,23695
+City,Tamil Nadu,Chennai,2019,commercial_goods,18516
+City,Tamil Nadu,Madras,2020,commercial_goods,8865
+City,Tamil Nadu,chennai,2021,commercial_goods,13152
+CITY,Tamil Nadu,chennai,2022,commercial_goods,17800
+City,Tamil Nadu,chennai,2023,commercial_goods,22649
+City,Tamil Nadu,chennai,2024,commercial_goods,23059
+City ,Tamil Nadu,Madras,2025,commercial_goods,24797
+City,TAMIL NADU,chennai,2026,commercial_goods,"23,907"
+City,Tamil Nadu,Madras,2017,electric_two_wheeler,321
+City,Tamil Nadu,chennai,2018,electric_two_wheeler,
+City ,Tamil Nadu,Madras,2019,electric_two_wheeler,
+State,Jammu & Kashmir,,2022,four_wheeler,20096
+City,Tamil Nadu,Chennai,2020,electric_two_wheeler,2619
+City,Tamil Nadu,Chennai,2021,electric_two_wheeler,4643
+City,Tamil Nadu,Madras,2022,electric_two_wheeler,14541
+city,Tamil Nadu,chennai,2023,electric_two_wheeler,22501
+City,Tamil Nadu,Chennai,2024,electric_two_wheeler,24186
+City,Tamil Nadu,Chennai,2025,electric_two_wheeler,
+City,Tamil Nadu,Chennai,2026,electric_two_wheeler,"48,842"
+City,Tamil Nadu,Madras,2017,electric_four_wheeler,13
+city,Tamil Nadu,chennai,2018,electric_four_wheeler,22
+State,Puducherry,,2017,two_wheeler,87129
+City,Tamil Nadu,Chennai,2019,electric_four_wheeler,34
+STATE,Jharkhand,,2020,four_wheeler,
+City,Tamil Nadu,Chennai,2020,electric_four_wheeler,47
+city,Tamil Nadu,Chennai,2021,electric_four_wheeler,169
+City,Tamil Nadu,chennai,2022,electric_four_wheeler,504
+City,Tamil Nadu,Chennai,2023,electric_four_wheeler,1445
+City,Tamil Nadu,Chennai,2024,electric_four_wheeler,2013
+City,Tamil Nadu,chennai,2025,electric_four_wheeler,3413
+City,Tamil Nadu,Madras,2026,electric_four_wheeler,"5,136"
+City,West Bengal,Calcutta,2017,two_wheeler,210901
+City,West Bengal,Kolkata,2018,two_wheeler,207444
+City,West Bengal,kolkata,2019,two_wheeler,220023
+City,West Bengal,Calcutta,2020,two_wheeler,161616
+City,West Bengal,Calcutta,2021,two_wheeler,165780
+City,West Bengal,kolkata,2022,two_wheeler,
+City,West Bengal,Calcutta,2023,two_wheeler,209568
+City ,West Bengal,Kolkata,2024,two_wheeler, 218281 
+City,West Bengal,kolkata,2025,TWO_WHEELER,208971
+City,West Bengal,Kolkata,2026,two_wheeler,253769
+City,WEST BENGAL,kolkata,2017,Four_Wheeler,35147
+City,West Bengal,Kolkata,2018,four_wheeler,"36,910"
+City,West Bengal,Kolkata,2019,four_wheeler,40259
+State,Andaman & Nicobar Islands,,2026,electric_four_wheeler,23
+City,west bengal,Kolkata,2020,four_wheeler,
+City,West Bengal,Calcutta,2021,four_wheeler,29113
+City,Karnataka,Bengaluru,2025,electric_two_wheeler,120653
+City,West Bengal,kolkata,2022,four wheeler,45725
+City,West Bengal,Kolkata,2023,four_wheeler,51384
+State,Chandigarh,,2025,commercial_goods, 1245 
+City,West Bengal,Calcutta,2024,four_wheeler,48134
+City,West Bengal,Calcutta,2025,four_wheeler,47694
+City,West Bengal,kolkata,2026,four_wheeler,55866
+City,Karnataka,Bangalore,2020,electric_two_wheeler,5797
+City,West Bengal,Kolkata,2017,commercial_goods,13247
+City,West Bengal,Kolkata,2018,commercial_goods,16281
+City,West Bengal,kolkata,2019,commercial_goods,13642
+City,W. Bengal,Kolkata,2020,commercial_goods,8124
+City,West Bengal,Calcutta,2021,commercial_goods,11237
+City,West  Bengal,Calcutta,2022,commercial_goods,12968
+City,West Bengal,Kolkata,2023,commercial_goods,15997
+City,West Bengal,Kolkata,2024,commercial_goods,14139
+city,West Bengal,Kolkata,2025,commercial goods,
+CITY,West Bengal,kolkata,2026,commercial_goods,
+City,West Bengal,Kolkata,2017,electric_two_wheeler,99
+State,Jammu & Kashmir,,2024,two_wheeler,177923
+City,West Bengal,Calcutta,2018,electric_two_wheeler,144
+City,West Bengal,kolkata,2019,electric_two_wheeler,418
+City,West Bengal,Calcutta,2020,electric_two_wheeler,518
+City,West Bengal,kolkata,2021,electric_two_wheeler,1396
+State ,Odisha,,2024,electric_four_wheeler,NA
+City,West Bengal,Calcutta,2022,electric_two_wheeler,3540
+City,West Bengal,Calcutta,2023,electric_two_wheeler,6188
+City, West Bengal,kolkata,2024,electric_two_wheeler,5822
+City,West Bengal,Calcutta,2025,electric_two_wheeler, 8860 
+State,Tripura,,2024,electric_two_wheeler,3566
+City,West Bengal,kolkata,2026,electric_two_wheeler,11207
+City,West Bengal,Calcutta,2017,electric_four_wheeler,2
+City,West Bengal,Kolkata,2018,electric_four_wheeler,4
+City,West Bengal,Kolkata,2019,electric_four_wheeler,10
+City,Tamil Nadu,Chennai,2021,electric_two_wheeler,4643
+City,West Bengal,Kolkata,2020,electric_four_wheeler,13
+City,West Bengal,Kolkata,2021,electric_four_wheeler,40
+State,Punjab,,2019,electric_four_wheeler,61
+City,West Bengal,Kolkata,2022,electric_four_wheeler,99
+City,West Bengal,kolkata,2023,electric_four_wheeler,230
+City,West Bengal,Kolkata,2024,electric_four_wheeler,579
+City,West Bengal,Kolkata,2025,electric_four_wheeler,1077
+City,West Bengal ,kolkata,2026,electric_four_wheeler,1096
+City,Karnataka,Bangalore,2017,two_wheeler,309608
+City,Karnataka,bengaluru,2018,two wheeler,290220
+City,Karnataka,Bengaluru,2019,two_wheeler,332996
+City,Karnataka,bengaluru,2020,two_wheeler,284217
+City,Karnataka,Bengaluru,2021,two_wheeler,297397
+City ,Karnataka,Bengaluru,2022,two_wheeler,390163
+City,Karnataka,Bangalore,2023,two_wheeler,399718
+City,Karnataka,Bangalore ,2024,two_wheeler,352914
+City,Karnataka,Bangalore,2025,two_wheeler,398267
+State,Gujarat,,2019,four_wheeler,168323
+City,Karnataka,BENGALURU,2026,two_wheeler,405041
+City,Karnataka,BENGALURU,2017,four_wheeler,67237
+City,Karnataka,Bangalore,2018,four_wheeler,
+City,Karnataka,BENGALURU,2019,four_wheeler,79322
+City,Karnataka,BENGALURU,2020,four_wheeler,57406
+City,Karnataka,Bengaluru,2021,four_wheeler,69283
+City,Karnataka,Bangalore,2022,four_wheeler,98261
+City,Karnataka,Bengaluru,2023,Four Wheeler,97030
+City,Karnataka,Bangalore,2024,four_wheeler,105267
+City,Karnataka,Bengaluru,2025,four_wheeler,117369
+City,Karnataka,bengaluru,2026,four_wheeler,115139
+City,Karnataka,Bengaluru,2017,commercial_goods,16519
+City,Karnataka,Bangalore ,2018,commercial_goods,17044
+City,Karnataka,Bangalore ,2019,commercial_goods,17600
+City,Karnataka,Bangalore ,2020,commercial_goods,10960
+State,Himachal Pradesh,,2020,four_wheeler,15345
+City,Karnataka,Bengaluru,2021,commercial_goods,11365
+City,Karnataka,Bangalore,2022,commercial_goods,15527
+City,Karnataka,Bangalore ,2023,commercial_goods,17607
+State,Jharkhand,,2019,two_wheeler,420346
+State,Goa,,2022,electric_two_wheeler,972
+City,Karnataka,Bengaluru,2024,commercial_goods,17754
+City,Karnataka,BENGALURU,2025,commercial_goods,"20,971"
+City,KARNATAKA,BENGALURU,2026,commercial_goods,23173
+State,Goa,,2017,commercial_goods,2208
+State,Tamil Nadu,,2018,electric_two_wheeler,2892
+City,Karnataka,Bengaluru,2017,electric_two_wheeler,924
+City,Karnataka,Bangalore ,2018,Electric_Two_Wheeler,2190
+City,Karnataka,BENGALURU,2019,electric_two_wheeler,3108
+City,Karnataka,Bangalore,2020,electric_two_wheeler,5797
+City,Karnataka,Bangalore,2021,electric_two_wheeler,14305
+City,Karnataka,bengaluru,2022,electric_two_wheeler,36270
+City,Karnataka,Bengaluru,2023,electric_two_wheeler,57170
+City,Karnataka,BENGALURU,2024,electric_two_wheeler,78043
+City,Karnataka,Bengaluru,2025,electric_two_wheeler,120653
+CITY,Karnataka,Bengaluru,2026,electric_two_wheeler,126401
+City,Karnataka,Bengaluru,2017,electric_four_wheeler,55
+City,Karnataka,Bengaluru,2018,electric_four_wheeler,125
+City,Karnataka,Bangalore ,2019,electric_four_wheeler,231
+City,Karnataka,BENGALURU,2020,electric_four_wheeler,343
+City,Karnataka,Bengaluru,2021,electric_four_wheeler,
+City,Karnataka,Bangalore,2022,electric_four_wheeler,2344
+City,Karnataka,BENGALURU,2023,electric_four_wheeler,5426
+City,Karnataka,Bengaluru,2024,electric_four_wheeler,11134
+City,Karnataka,Bangalore,2025,electric_four_wheeler,16308
+City,Karnataka,Bangalore,2026,electric_four_wheeler,24455
